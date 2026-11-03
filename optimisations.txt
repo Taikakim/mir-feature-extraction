@@ -1,0 +1,36 @@
+
+# AMD ROCm Optimization Research Findings
+
+Based on the review of AMD ROCm documentation (ROCm 6.0+ era), the following technologies are identified as critical for optimizing PyTorch models like Demucs on AMD hardware (specifically RDNA4/CDNA architectures).
+
+## 1. torch.compile with ROCm Backends
+*   **Default Inductor**: Uses Triton for generating kernels.
+    *   **RDNA4 Status**: Fully supported. Triton generates wavefront-aware code suitable for RDNA w/ WMMA.
+*   **Mode `reduce-overhead`**: Uses CUDA Graphs to minimize kernel launch latency. Effective for static shapes but problematic for dynamic audio lengths (causes recompilation).
+    *   **RDNA4 Status**: Supported, provided shapes are static.
+*   **Mode `max-autotune`**: Aggressively profiles different Triton configs and fused kernels (e.g., convolution + activation).
+    *   **RDNA4 Status**: Supported, but compilation times can be extreme.
+*   **Backend `migraphx`**: AMD's graph inference engine. Can fuse operators more aggressively than Inductor. Usage: `torch.compile(model, backend="migraphx")`.
+    *   **RDNA4 Status**: Excellent support. MIGraphX is designed to work across AMD architectures including consumer cards.
+
+## 2. AITER (AI Tensor Engine for ROCm)
+AITER is a library of highly optimized, hand-tuned kernels for ROCm.
+*   **Key Optimizations**: `aiter.flash_attn_func()`, `aiter.layer_norm()`.
+*   **Relevance**: Can replace standard PyTorch ops in Demucs via monkey-patching.
+*   **RDNA4 WARNING**: AITER heavily relies on **CK-Tile** and **MFMA** (Matrix Fused Multiply Add) instructions which are specific to CDNA (MI200/MI300) architectures. RDNA4 uses **WMMA** (Wave Matrix Multiply Accumulate).
+    *   **Action**: Must verify if AITER has WMMMA kernels. If not, this path will crash on RDNA4. Fallback: Generic Triton kernels (via `torch.compile`).
+
+## 3. Composable Kernels (CK) & CK-Tile
+*   **Concept**: A C++ template library for writing high-performance kernels.
+*   **FlashAttention-v2**: CK-Tile enables efficient FA-v2 implementation on AMD.
+*   **RDNA4 WARNING**: Primarily targets CDNA (MFMA). Verify `gfx1200` or `gfx1201` support in the CK repo before using.
+
+## 4. Triton on ROCm
+*   **Role**: The intermediate language for `torch.compile` (Inductor).
+*   **Optimization**: Custom Triton kernels can be written for specific operations.
+*   **RDNA4 Status**: Best bet for custom kernels on RDNA4. Triton handles the abstraction to ISA better than raw HIP/CK for this arch.
+
+## 5. Architectural Considerations for Demucs
+*   **Attention**: The Transformer encoder uses `scaled_dot_product_attention`. Replacing this with `aiter.flash_attn_func` is a high-priority optimization.
+*   **Dynamic Shapes**: Audio input length varies. Optimizations (Graphs, MIGraphX) favor static shapes. Padding audio to fixed "buckets" or "segments" is crucial to leverage `reduce-overhead` or `migraphx`.
+*   **Memory Layout**: Ensure tensors are contiguous and Channels-Last (NHWC) where appropriate for convolutions (though Audio is often NTC), as Tensor Cores/Matrix Cores prefer specific layouts.

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "kind": "latch",
+ "name": "punch_beefiest2",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "latch": [
+   {
+    "head": "rms_energy_bass",
+    "kind": "constant",
+    "value": -4.19506678,
+    "gain": 6092.8,
+    "start_pct": 0.0,
+    "end_pct": 0.88
+   },
+   {
+    "head": "rms_energy_body",
+    "kind": "constant",
+    "value": 13.40223189,
+    "gain": 6297.6,
+    "start_pct": 0.01,
+    "end_pct": 0.88
+   }
+  ],
+  "rho": 4264.96,
+  "mu": 3655.68,
+  "gamma": 0.25,
+  "n_iter": 6
+ }
+}

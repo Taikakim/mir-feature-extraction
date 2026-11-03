@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "kind": "workspace",
+ "name": "punch_beefiest2",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "refs": {
+   "latch": "punch_beefiest2",
+   "prompt": "punch_beefiest2",
+   "sampler": "punch_beefiest2",
+   "dora": "punch_beefiest2"
+  }
+ }
+}

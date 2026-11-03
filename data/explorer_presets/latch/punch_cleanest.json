@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "kind": "latch",
+ "name": "punch_cleanest",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "latch": [
+   {
+    "head": "rms_energy_bass",
+    "kind": "constant",
+    "value": -10.00868718,
+    "gain": 8448.0,
+    "start_pct": 0.0,
+    "end_pct": 1.0
+   },
+   {
+    "head": "rms_energy_body",
+    "kind": "constant",
+    "value": -4.29187523499999,
+    "gain": 11417.6,
+    "start_pct": 0.0,
+    "end_pct": 1.0
+   }
+  ],
+  "rho": 5913.599999999999,
+  "mu": 5068.8,
+  "gamma": 0.25,
+  "n_iter": 8
+ }
+}

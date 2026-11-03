@@ -1,0 +1,5 @@
+{
+  "summary": "Analysis of the onset steering evaluation results at step 54000 across gains 1.1 to 2.0. Details steering correlation, slope, MAE, PQ/CE metrics, and identifies gain 1.20 as the optimal steering threshold.",
+  "updatedAt": "2026-06-21T07:20:45.987637251Z",
+  "userFacing": true
+}

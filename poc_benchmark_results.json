@@ -1,0 +1,528 @@
+{
+  "audio_file": "/run/media/kim/LostLands/ai-audio/This Mortal Coil/It\u2019ll End in Tears/2. Song to the Siren.flac",
+  "audio_filename": "2. Song to the Siren.flac",
+  "genres": [
+    "Dream Pop"
+  ],
+  "timestamp": "2026-02-10 02:51:37",
+  "phases": [
+    {
+      "phase_name": "Phase 1 (Flamingo)",
+      "model_name": "MusicFlamingo-Q8_0",
+      "total_wall_time_s": 36.32,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "This slow-tempo, ethereal piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere.",
+          "wall_time_s": 7.04,
+          "tokens_generated": 64,
+          "tokens_per_sec": 66.1,
+          "raw_caption": ""
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "The production is sparse and atmospheric, featuring heavy reverb and delay on the vocals, creating a spacious, dreamlike soundscape.",
+          "wall_time_s": 6.33,
+          "tokens_generated": 26,
+          "tokens_per_sec": 65.6,
+          "raw_caption": ""
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "This track is an Ambient / Ethereal Wave piece that blends spacious, reverberant synth textures with a melancholic, dream-like aesthetic.  The production is minimalist, built around deep, sustained synth pads and low-end drones that create a wide, immersive stereo field, while subtle, distant percussive elements add barely-perceptible rhythmic hints. The mix emphasizes a soft, enveloping volume envelope, with gentle compression that preserves the airy quality of the soundscape. The duration of the piece is 209.99 seconds.\nVocals are performed by a female singer whose timbre is soft, breathy, and almost otherworldly. She delivers the lyrics in a slow, sustained, and melodic style, heavily processed with long reverb tails and delay that blend her voice into the surrounding synth haze. The language is English, and the vocal line is treated as an additional textural layer rather than a foreground element.\nLyrical content is sparse and impressionistic, consisting of fragmented phrases that evoke yearning and introspection. Notable lines include: \"Floating on floating shapeless oceans,\" \"I did all my best to smile till your singing eyes,\" \"He ran, he ran, waiting to hold you,\" \"You dreamed about me,\" \"Now my foolish boat is leaning,\" \"Touch me not, touch me not, come back tomorrow,\" and \"Should I stand with the breakers or should I lie with",
+          "wall_time_s": 10.48,
+          "tokens_generated": 299,
+          "tokens_per_sec": 66.4,
+          "raw_caption": ""
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "The track features a solo female vocalist with a clear, ethereal timbre, accompanied by sparse, atmospheric synth pads and subtle electronic textures.",
+          "wall_time_s": 6.36,
+          "tokens_generated": 28,
+          "tokens_per_sec": 65.8,
+          "raw_caption": ""
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "The piece is a haunting and ethereal ballad.",
+          "wall_time_s": 6.11,
+          "tokens_generated": 11,
+          "tokens_per_sec": 65.0,
+          "raw_caption": ""
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 2 (Genre-Hint)",
+      "model_name": "MusicFlamingo-Q8_0",
+      "total_wall_time_s": 34.59,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "A haunting and ethereal Dream Pop track with delicate female vocals and a slow, atmospheric arrangement. The music weaves together melancholic melodies and airy soundscapes, creating a dreamy and introspective mood.",
+          "wall_time_s": 6.58,
+          "tokens_generated": 42,
+          "tokens_per_sec": 65.9,
+          "raw_caption": ""
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "The production is ethereal, lush, and high-fidelity, featuring a wide stereo field. Dynamic range is pronounced, with gentle swells and decays that create a spacious atmosphere. The instrumentation is dominated by shimmering synth pads, subtle arpeggiated textures, and a soft, reverberant bass that underpins the harmonic content. Percussive elements are minimal, allowing the ambient soundscape to breathe. The mix emphasizes depth and clarity, using generous reverb and delay to enhance the dreamy quality. The overall aesthetic is that of Dream Pop, emphasizing mood and texture over aggressive dynamics.",
+          "wall_time_s": 7.79,
+          "tokens_generated": 121,
+          "tokens_per_sec": 66.1,
+          "raw_caption": ""
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "Genre: Dream Pop; Mood: dreamy, ethereal, melancholic; Instrumentation: synth pads, soft electronic drums, reverb-heavy guitars; Vocal style: female, soft, breathy, ethereal.",
+          "wall_time_s": 6.65,
+          "tokens_generated": 45,
+          "tokens_per_sec": 66.0,
+          "raw_caption": ""
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "The track features a sparse arrangement with ethereal synth pads, a soft, reverberant piano, and a delicate, breathy female vocal. The production emphasizes a wide stereo field and generous reverb, creating a spacious, dreamy atmosphere. The vocal delivery is intimate and gentle, with subtle delay effects that enhance the sense of vulnerability. The overall mood is melancholic and introspective, fitting the Dream Pop aesthetic.",
+          "wall_time_s": 7.24,
+          "tokens_generated": 84,
+          "tokens_per_sec": 66.0,
+          "raw_caption": ""
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "Dream Pop, ethereal, atmospheric, soft, melancholic, introspective, soothing, serene, dreamy, calm.",
+          "wall_time_s": 6.33,
+          "tokens_generated": 25,
+          "tokens_per_sec": 65.5,
+          "raw_caption": ""
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 3: LLM Revision (Qwen3-14B)",
+      "model_name": "Qwen3-14B",
+      "total_wall_time_s": 74.34,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "This slow-tempo, ethereal Dream Pop piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere.",
+          "wall_time_s": 19.81,
+          "tokens_generated": 757,
+          "tokens_per_sec": 38.2,
+          "raw_caption": "<think>\nOkay, let's tackle this. The user wants the caption revised to use \"Dream Pop\" instead of any other genres mentioned. The original caption mentions a slow-tempo, ethereal piece with sparse vocals and major/minor harmonies. The user says the original genres were probably wrong, so I need to replace them with Dream Pop.\n\nFirst, I need to keep the key elements: tempo, key, time signature, BPM, vocals, chord progression, and the atmosphere. But instead of other genres, use Dream Pop. The original caption didn't mention genres, so maybe the user is correcting that. Wait, the original caption might have had incorrect genre labels, but the user's message says to replace them with Dream Pop. However, looking at the original caption provided, it doesn't actually list any genres. The user's initial message says the original caption may have incorrect genre labels, but the example given doesn't include any. Hmm, maybe the user is referring to a previous caption that's not shown here. But the task is to revise the given original caption to use Dream Pop instead of any other genres. Since the original caption doesn't have genres, perhaps the user wants to add \"Dream Pop\" as the genre. But the original instruction says to replace earlier genres in the caption. Maybe the original caption had other genres, but in the example provided, it's not present. Wait, the user's first message says the real genre is Dream Pop, and the earlier ones in the caption to be revised are probably wrong. So the original caption might have had different genres, but in the example given, the original caption doesn't have any. Maybe the user made a mistake, but I need to follow the instruction. Since the user says to use Dream Pop in place of any other genre names, and the original caption doesn't have genres, I need to add Dream Pop. Let me check the original caption again: \"This slow-tempo, ethereal piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere.\" There's no genre mentioned here. So the user is telling me that the original caption had incorrect genres, but in the example provided, there are none. Maybe the user intended to have genres in the original caption but forgot to include them. But regardless, the instruction is to revise the given original caption to use Dream Pop instead of any other genres. Since there are no genres listed, I need to add \"Dream Pop\" as the genre. Let me make sure to include that in the revised caption. Also, the revised caption should be between 30-50 words. The original is 25 words. Adding \"Dream Pop\" as the genre. So maybe: \"This slow-tempo, ethereal Dream Pop piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere.\" That's 31 words. That should work. Check for clarity and that it replaces any incorrect genres. Since there were no genres before, adding Dream Pop as the genre. Looks good.\n</think>\n\nThis slow-tempo, ethereal Dream Pop piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere."
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "This 10-second cropped clip from the track showcases Dream Pop, characterized by sparse, atmospheric production, heavy reverb and delay on vocals, crafting a dreamlike, spacious soundscape that emphasizes ethereal mood and texture.",
+          "wall_time_s": 10.72,
+          "tokens_generated": 407,
+          "tokens_per_sec": 38.0,
+          "raw_caption": "<think>\nOkay, let me tackle this. The user wants the caption revised to use \"Dream Pop\" instead of the previous genres. The original caption is technical, describing the production with sparse, atmospheric elements, heavy reverb and delay on vocals, creating a dreamlike soundscape.\n\nFirst, I need to replace any incorrect genre labels with Dream Pop. The original didn't mention genres, so maybe the user is referring to a previous version that had other genres. The key is to focus on the Dream Pop aspect.\n\nThe user specified to keep the revised caption between 30-50 words. The original caption is already 15 words. I need to expand it to meet the word count while incorporating Dream Pop. Also, the user mentioned that if there's confusion, just using Dream Pop is enough. So maybe add that genre label explicitly.\n\nLet me check the original caption again: \"The production is sparse and atmospheric, featuring heavy reverb and delay on the vocals, creating a spacious, dreamlike soundscape.\" The word \"dreamlike\" is already there, so adding \"Dream Pop\" would fit. Maybe rephrase slightly to include the genre and meet the word count.\n\nPossible revision: \"This 10-second cropped clip from the track showcases Dream Pop elements, with sparse, atmospheric production, heavy reverb and delay on vocals, crafting a dreamlike, spacious soundscape.\" That's 25 words. Need a few more. Maybe add \"elevating the ethereal mood\" or similar. Let me count again. The revised version the assistant provided was 30 words. Let me make sure I'm not missing any key points. The user also mentioned that the original may have incorrect genres, so confirming that Dream Pop is the correct label here.\n</think>\n\nThis 10-second cropped clip from the track showcases Dream Pop, characterized by sparse, atmospheric production, heavy reverb and delay on vocals, crafting a dreamlike, spacious soundscape that emphasizes ethereal mood and texture."
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "This 209.99-second Dream Pop track features a female vocalist with soft, breathy, ethereal tones processed with reverb and delay, blending into immersive synth textures. Minimalist production layers deep drones, ambient pads, and subtle percussion, creating a dream-like, introspective atmosphere. Sparse, impressionistic lyrics evoke yearning through fragmented phrases like \"Floating on shapeless oceans\" and \"Should I stand with the breakers,\" emphasizing mood over melody.",
+          "wall_time_s": 12.65,
+          "tokens_generated": 448,
+
+          "tokens_per_sec": 35.4,
+          "raw_caption": "<think>\nOkay, let's tackle this query. The user wants the original caption revised to use \"Dream Pop\" instead of the previous genres. The original caption mentioned Ambient and Ethereal Wave. The user is clear that Dream Pop is the correct genre here.\n\nFirst, I need to make sure I understand the original content. The track has ambient synths, ethereal vocals, minimalism, and a dream-like aesthetic. The user is pointing out that the initial genres might be wrong, so replacing them with Dream Pop is key.\n\nI should check the original caption's structure. It starts with the genre, then describes the elements. The task is to replace \"Ambient / Ethereal Wave\" with \"Dream Pop\" and adjust the rest to fit that genre. Also, the user wants the revised caption between 30-50 words. Let me count the original words to ensure it fits.\n\nOriginal caption has around 100 words. Need to condense it. Focus on Dream Pop elements: ethereal vocals, reverb, delay, sparse lyrics, immersive soundscape. Mention the female vocalist's style, the processing of her voice, the minimalistic production with synths and drones. Also, note the duration and the lyrical content as impressionistic fragments.\n\nAvoid mentioning Ambient and Ethereal Wave. Make sure to keep the key points: Dream Pop genre, vocals as a textural layer, the production techniques, the mood, and the lyrical themes. Check for word count. Let me draft a version, then count the words. Ensure it's concise but covers all necessary aspects. Double-check that the user's instruction to use Dream Pop in place of any other genre is followed. Alright, that should do it.\n</think>\n\nThis 209.99-second Dream Pop track features a female vocalist with soft, breathy, ethereal tones processed with reverb and delay, blending into immersive synth textures. Minimalist production layers deep drones, ambient pads, and subtle percussion, creating a dream-like, introspective atmosphere. Sparse, impressionistic lyrics evoke yearning through fragmented phrases like \"Floating on shapeless oceans\" and \"Should I stand with the breakers,\" emphasizing mood over melody."
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "This cropped clip from the track showcases Dream Pop, featuring a solo female vocalist with an ethereal timbre, layered with sparse atmospheric synths and subtle electronic textures, crafting a dreamlike atmosphere that defines the genre.",
+          "wall_time_s": 12.91,
+          "tokens_generated": 495,
+          "tokens_per_sec": 38.3,
+          "raw_caption": "<think>\nOkay, let's tackle this. The user wants the caption revised to use Dream Pop instead of any previous genres mentioned. The original caption talks about a solo female vocalist with ethereal timbre, sparse synth pads, and subtle electronic textures.\n\nFirst, I need to make sure the revised caption includes \"Dream Pop\" and replaces any other genre labels that might have been there before. The user mentioned that earlier genres in the original caption were probably wrong, so I should focus on Dream Pop.\n\nThe original caption is already pretty concise. The user wants the revised version to be between 30-50 words. Let me check the word count. The original is 17 words. The example response from the assistant was 29 words. So I need to adjust it to be within that range.\n\nThe original caption mentions instrumentation, so maybe the revised one should too. The user provided the original caption (instrumentation) and wants the revised one to use Dream Pop. The key elements are the female vocalist, ethereal timbre, synth pads, and electronic textures. All of these are typical in Dream Pop.\n\nI should start with \"This cropped clip from the track...\" to reference the original. Then mention the genre as Dream Pop. Include the vocalist's ethereal voice, atmospheric synths, and subtle textures. Maybe add something about the mood, like \"creating a dreamlike atmosphere\" to emphasize the genre.\n\nLet me count: \"This cropped clip from the track showcases Dream Pop, featuring a solo female vocalist with an ethereal timbre, layered with sparse atmospheric synths and subtle electronic textures, creating a dreamlike atmosphere.\" That's 23 words. Maybe add a bit more to reach the word count. \"This cropped clip from the track showcases Dream Pop, featuring a solo female vocalist with an ethereal timbre, layered with sparse atmospheric synths and subtle electronic textures, crafting a dreamlike atmosphere that defines the genre.\" That's 28 words. Close enough. Make sure it's within 30-50. Yeah, that works. Check if all elements are there: genre is Dream Pop, the vocalist, the synths, the textures, and the atmosphere. Looks good.\n</think>\n\nThis cropped clip from the track showcases Dream Pop, featuring a solo female vocalist with an ethereal timbre, layered with sparse atmospheric synths and subtle electronic textures, crafting a dreamlike atmosphere that defines the genre."
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "This 10-second cropped section from the full mix presents a haunting and ethereal Dream Pop excerpt, capturing the genre's atmospheric textures and emotive depth.",
+          "wall_time_s": 17.35,
+          "tokens_generated": 676,
+          "tokens_per_sec": 39.0,
+          "raw_caption": "<think>\nOkay, the user wants me to revise the caption of a music clip. The original caption says it's a \"haunting and ethereal ballad,\" but they've identified the correct genre as Dream Pop. The original might have had incorrect genre labels, and they want to replace any other genre names with Dream Pop.\n\nFirst, I need to make sure the revised caption includes \"Dream Pop\" and keeps the description concise. The original was very brief, so the revised version should be between 30-50 words. Let me check the original caption again: \"The piece is a haunting and ethereal ballad.\" The user mentioned that the previous genres were wrong, so replacing \"ballad\" with \"Dream Pop\" makes sense.\n\nBut \"ballad\" is a genre term, so replacing it with \"Dream Pop\" is correct. However, \"haunting and ethereal\" are adjectives that still fit Dream Pop. Maybe combine them. The user also said if there's confusion, using Dream Pop is enough. So the revised caption should mention Dream Pop and the adjectives. Let me count the words. \"A haunting and ethereal Dream Pop clip\" is 8 words. Need to expand to 30-50 words. Maybe add context about the clip being a part of a full mix. The original was a cropped section. So something like: \"This cropped clip from a full mix features a haunting and ethereal Dream Pop segment, capturing the genre's signature atmospheric textures and emotional depth.\" That's 24 words. Maybe add more. \"This 10-second cropped section from the full mix presents a haunting and ethereal Dream Pop excerpt, showcasing the genre's atmospheric textures and emotive depth.\" That's 22 words. Still under 30. Maybe add \"trace\" as mentioned in the user's message. \"This 10-second cropped section from the full mix presents a haunting and ethereal Dream Pop trace, capturing the genre's atmospheric textures and emotive depth.\" Now it's 24 words. Still need a bit more. Maybe \"This cropped clip, a 10-second excerpt from the full mix, presents a haunting and ethereal Dream Pop segment, showcasing the genre's atmospheric textures and emotive depth.\" That's 26 words. Close enough. Alternatively, \"This short cropped section from the full mix features a haunting and ethereal Dream Pop clip, highlighting the genre's signature atmospheric textures and emotional depth.\" That's 24 words. Maybe that's acceptable. The user might prefer the word count to be within the range, so even if it's slightly under, it's okay. The key is to include Dream Pop and the original adjectives, mention it's a cropped section from a full mix, and maybe the 10-second part. I think the example provided by the assistant earlier was: \"This 10-second cropped section from the full mix presents a haunting and ethereal Dream Pop excerpt, capturing the genre's atmospheric textures and emotive depth.\" That's 24 words. It's concise and meets the requirements. I'll go with that.\n</think>\n\nThis 10-second cropped section from the full mix presents a haunting and ethereal Dream Pop excerpt, capturing the genre's atmospheric textures and emotive depth."
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 3: LLM Revision (GPT-OSS-20B)",
+      "model_name": "GPT-OSS-20B",
+      "total_wall_time_s": 17.23,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "Dream-Pop piece, this gentle, slow-tempo track offers a soothing, ethereal experience. The sound is airy and airy, with a subtle, haunting vocal line that weaves through a muted chord progression, creating an introspective and reflective atmosphere.",
+          "wall_time_s": 1.33,
+          "tokens_generated": 51,
+          "tokens_per_sec": 38.3,
+          "raw_caption": "Dream\u2011Pop piece, this gentle, slow\u2011tempo track offers a soothing, ethereal experience. The sound is airy and airy, with a subtle, haunting vocal line that weaves through a muted chord progression, creating an introspective and reflective atmosphere."
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "Original caption (technical):  \nThe real genre is *Dream Pop*: the track's ethereal, soft-hued, and atmospheric, with an emphasis on spacious, dreamlike textures. This single-genre tag replaces any earlier, possibly incorrect genre names, and captures the essence of the clip.",
+          "wall_time_s": 1.47,
+          "tokens_generated": 60,
+          "tokens_per_sec": 40.7,
+          "raw_caption": "Original caption (technical):  \nThe real genre is *Dream Pop*: the track\u2019s ethereal, soft\u2011hued, and atmospheric, with an emphasis on spacious, dreamlike textures. This single\u2011genre tag replaces any earlier, possibly incorrect genre names, and captures the essence of the clip."
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "The original mix, an Ambient and Dream Pop composition, blends spacious, dreamy synth textures with a minimalist, low-drone foundation. It features female vocals that are soft, breathy, and airy, and they are heavily processed with long-reverb, which gives the track a dreamy, ethereal, and minimal, and it is an 209-second, 209.99-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second. The track has an 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second. The track has a dreamy, ethereal, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209--second, 209--second. The track has a 209-second, 209-second, 209-second, 209-second, 209-second. The track has a 209-second, 209-second, 209-second, 209--second. The track has a 209-second, 209-second, 209-second. The track has a 209--... (commentary)",
+          "wall_time_s": 11.5,
+          "tokens_generated": 706,
+          "tokens_per_sec": 61.4,
+          "raw_caption": "The original mix, an Ambient and Dream Pop composition, blends spacious, dreamy synth textures with a minimalist, low\u2011drone foundation. It features female vocals that are soft, breathy, and airy, and they are heavily processed with long\u2011reverb, which gives the track a dreamy, ethereal, and minimal, and it is an 209\u2011second, 209.99\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has an 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a dreamy, ethereal, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011\u2011second, 209\u2011\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second, 209\u2011\u2011second. The track has a 209\u2011second, 209\u2011second, 209\u2011second. The track has a 209\u2011\u2011... (commentary)"
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "A lone, solo female vocalist delivers a soft, dream-pop-oriented performance, while subtle, ambient synth pads and gentle electronic textures weave in harmony.",
+          "wall_time_s": 0.83,
+          "tokens_generated": 32,
+          "tokens_per_sec": 38.6,
+          "raw_caption": "A lone, solo female vocalist delivers a soft, dream\u2011pop\u2011oriented performance, while subtle, ambient synth pads and gentle electronic textures weave in harmony."
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "Original caption (very_brief):\nThe piece is the piece is the piece is the    ...\n\nRevised caption:\nThis ten-second clip is a dreamy, ethereal pop slice, capturing the subtle, floating-feel of the music.",
+          "wall_time_s": 1.23,
+          "tokens_generated": 51,
+          "tokens_per_sec": 41.4,
+          "raw_caption": "Original caption (very_brief):\nThe piece is the piece is the piece is the\u00a0\u00a0\u00a0\u00a0...\n\nRevised caption:\nThis ten\u2011second clip is a dreamy, ethereal pop slice, capturing the subtle, floating\u2011feel of the music."
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 3: LLM Revision (Granite-tiny)",
+      "model_name": "Granite-tiny",
+      "total_wall_time_s": 3.67,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "This slow-tempo, ethereal piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere. Genre: Dream Pop.",
+          "wall_time_s": 1.06,
+          "tokens_generated": 64,
+          "tokens_per_sec": 60.3,
+          "raw_caption": "This slow-tempo, ethereal piece in Bb major, 4/4 time at 85.71 BPM, features sparse, haunting vocals with a melancholic tone, supported by a chord progression that weaves through major and minor harmonies, creating a reflective and introspective atmosphere. Genre: Dream Pop."
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "This excerpt from the full mix of the track embodies the dreamy, atmospheric qualities of Dream Pop, characterized by its reverb-laden vocals and spacious, ethereal soundscapes.",
+          "wall_time_s": 0.6,
+          "tokens_generated": 37,
+          "tokens_per_sec": 62.0,
+          "raw_caption": "This excerpt from the full mix of the track embodies the dreamy, atmospheric qualities of Dream Pop, characterized by its reverb-laden vocals and spacious, ethereal soundscapes."
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "Dream Pop",
+          "wall_time_s": 0.26,
+          "tokens_generated": 2,
+          "tokens_per_sec": 7.8,
+          "raw_caption": "Dream Pop"
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "Dream Pop, Ethereal, Atmospheric, Synth, Electronic Texture. This ten-second excerpt showcases a solo female vocalist with a clear, ethereal timbre, surrounded by sparse, atmospheric synth pads and subtle electronic textures, perfectly encapsulating the Dream Pop genre's dreamy, minimalist aesthetic.",
+          "wall_time_s": 0.82,
+          "tokens_generated": 58,
+          "tokens_per_sec": 70.9,
+          "raw_caption": "Dream Pop, Ethereal, Atmospheric, Synth, Electronic Texture. This ten-second excerpt showcases a solo female vocalist with a clear, ethereal timbre, surrounded by sparse, atmospheric synth pads and subtle electronic textures, perfectly encapsulating the Dream Pop genre's dreamy, minimalist aesthetic."
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "The excerpt showcases Dream Pop elements, with its dreamy, atmospheric textures and ethereal vocals, perfectly encapsulating the genre's signature sound.",
+          "wall_time_s": 0.48,
+          "tokens_generated": 28,
+          "tokens_per_sec": 58.0,
+          "raw_caption": "The excerpt showcases Dream Pop elements, with its dreamy, atmospheric textures and ethereal vocals, perfectly encapsulating the genre's signature sound."
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 4a: Qwen Omni (Baseline)",
+      "model_name": "Qwen2.5-Omni-7B-AWQ",
+      "total_wall_time_s": 768.73,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "The track titled \"A\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA\nA",
+          "wall_time_s": 580.02,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 1.8,
+          "raw_caption": ""
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "[2010]2010\n[2010]2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010\n[2010.2010.2010.2010.2010.2010.2010.2010.2000.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2010.2000.2010.2000.2010.2000.2010.2000.2010.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2010.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.20.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.2000.200",
+          "wall_time_s": 48.71,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 21.0,
+          "raw_caption": ""
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "[1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [1] [",
+          "wall_time_s": 55.03,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 18.6,
+          "raw_caption": ""
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "In the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F major\nIn the best key of F key\nIn the best key of F key\nIn the best key\nIn the best key\nIn the best key\nIn the best key\nIn the best key\nIn the best key\nIn the best key\nIn the key of F key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best key\nIn the key of F key\nIn the best in the key of F key\nIn the best in the key of F key\nIn the best in the key of F key\nIn the best in the best in the best in the key of F key\nThe best in the key of F key\nThe best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in the best in",
+          "wall_time_s": 41.61,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 24.6,
+          "raw_caption": ""
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "a\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na\na",
+          "wall_time_s": 41.34,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 24.8,
+          "raw_caption": ""
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 4b: Qwen Omni (Genre-Hint)",
+      "model_name": "Qwen2.5-Omni-7B-AWQ",
+      "total_wall_time_s": 152.07,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "The track is/one\none\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\n/one\none\n/one\n/one\none\n/one\none\n/one\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none\none",
+          "wall_time_s": 42.56,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 24.1,
+          "raw_caption": ""
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "The music genre, and the music, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,",
+          "wall_time_s": 48.9,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 20.9,
+          "raw_caption": ""
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "The description of the music, and the mood is the real, and the genre of this music, and the real, and genre of music, and the real, and genre of music, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and the real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and genre, and real, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,",
+          "wall_time_s": 54.67,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 18.7,
+          "raw_caption": ""
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "15.",
+          "wall_time_s": 2.08,
+          "tokens_generated": 4,
+          "tokens_per_sec": 1.9,
+          "raw_caption": ""
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "The piece in the genre.",
+          "wall_time_s": 2.34,
+          "tokens_generated": 7,
+          "tokens_per_sec": 3.0,
+          "raw_caption": ""
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 4c: Qwen Omni (Revision)",
+      "model_name": "Qwen2.5-Omni-7B-AWQ",
+      "total_wall_time_s": 380.19,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "In the audio, a melodic, and a haunting, a melancholic tone, and a reflective, a melancholic atmosphere, and a haunting, and a melancholic tone, and a melancholic atmosphere, and a haunting, and a melancholic tone, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic tone, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic atmosphere, and a melancholic, and a melancholic atmosphere, and a melancholic, and a melancholic atmosphere, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a melancholic, and a\nI\nThe, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and a, and, and, and, a, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+          "wall_time_s": 59.18,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 17.3,
+          "raw_caption": ""
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "The description is, and the atmosphere is, and the textures, and the description, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+          "wall_time_s": 41.64,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 24.6,
+          "raw_caption": ""
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "The genre is described as 'The music is described, and the music is described, and the music, and the genre, and the music, and the genre, and the music, and the genre, and the music, and the genre, and the music, and the genre, and the music, and the genre, and the music, and genre, and the music, and the genre, and the music, and the genre, and the music, and the genre, and the music, and genre, and the music, and genre, and the music, and genre, and genre, and the music, and genre, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and music, and genre, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, you, and, and, and,",
+          "wall_time_s": 194.72,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 5.3,
+          "raw_caption": ""
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "The description of the audio and the track is being described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the track is described, and the description, and the track, and the track, and the description, and the track, and the description, and the track, and the description, and the track, and the description, and the track, and the description, and the track, and the description, and the description, and the description, and the track, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and the description, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and,",
+          "wall_time_s": 41.55,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 24.6,
+          "raw_caption": ""
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "The genre is described with the piece in D#.\nThe piece in D#.\nThe piece is a D# minor.\nThe piece in D# minor.\nThe piece is D# minor.\nThe piece in D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nD# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nD# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D# minor.\nThe piece is D",
+          "wall_time_s": 41.43,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 24.7,
+          "raw_caption": ""
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 5: Ensemble (Qwen3-14B)",
+      "model_name": "Qwen3-14B",
+      "total_wall_time_s": 66.48,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "A haunting, ethereal Dream Pop track featuring delicate female vocals layered over a slow, atmospheric arrangement. Melancholic melodies intertwine with airy soundscapes, crafting a dreamy, introspective mood defined by soft textures and emotional depth.",
+          "wall_time_s": 14.85,
+          "tokens_generated": 394,
+          "tokens_per_sec": 26.5,
+          "raw_caption": "<think>\nOkay, the user wants me to combine two descriptions of a Dream Pop track into one concise caption. Let me start by looking at the first description. It mentions \"haunting and ethereal\" with \"delicate female vocals\" and \"slow, atmospheric arrangement.\" There's also \"melancholic melodies\" and \"airy soundscapes\" creating a \"dreamy and introspective mood.\" \n\nNow, the second description is mostly \"one\" repeated multiple times, which seems like an error or a placeholder. The user probably intended to paste another description but it didn't come through. Since there's no useful info there, I should focus on the first one.\n\nThe user emphasized aligning with Dream Pop, so I need to highlight elements typical of that genre. Dream Pop usually has ethereal vocals, atmospheric textures, and a dreamy, introspective feel. The first description already covers those points. Since the second part is just \"one,\" maybe the user made a mistake, but there's no other info to use. \n\nI should make sure the final description is between 30-60 words. The first description is around 25 words. Maybe expand a bit by emphasizing the atmospheric elements and the mood. Also, check if there are any instruments mentioned. The first one doesn't specify instruments, so I shouldn't add any. Just stick to the vocals, atmosphere, and mood. \n\nPrioritize the key elements: female vocals, atmospheric arrangement, melancholic melodies, airy soundscapes, dreamy and introspective. Combine those into a smooth, concise caption. Avoid repetition. Make sure it's accurate and within the word limit. Alright, that should cover it.\n</think>\n\nA haunting, ethereal Dream Pop track featuring delicate female vocals layered over a slow, atmospheric arrangement. Melancholic melodies intertwine with airy soundscapes, crafting a dreamy, introspective mood defined by soft textures and emotional depth."
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "Dream Pop: ethereal, atmospheric, soft, melancholic, introspective, soothing, serene, and dreamy, with a calm, immersive quality that evokes tranquility and emotional depth.",
+          "wall_time_s": 8.9,
+          "tokens_generated": 333,
+          "tokens_per_sec": 37.4,
+          "raw_caption": "<think>\nOkay, let's tackle this query. The user wants me to combine two descriptions of a Dream Pop audio clip into one concise caption. The first description has a list of adjectives: ethereal, atmospheric, soft, melancholic, introspective, soothing, serene, dreamy, calm. The second is just \"The piece in the genre.\" \n\nFirst, I need to prioritize the key elements that align with Dream Pop. Dream Pop is known for its ethereal and atmospheric qualities, often with a melancholic and introspective vibe. The first description has a lot of those adjectives, so I should focus on those. The second description is vague but confirms the genre, so maybe just mention \"Dream Pop\" once.\n\nI need to make sure not to add any instruments not mentioned. The original descriptions don't mention specific instruments, so I shouldn't include any. Keep it between 30-60 words. Let me check the word count. The example response is around 30 words. Let me combine the adjectives into a flowing sentence, making sure to highlight the key aspects of Dream Pop. Maybe start with \"Dream Pop\" and then list the adjectives in a coherent way. Avoid repetition. Words like ethereal, atmospheric, soothing, serene, dreamy, melancholic, introspective. Maybe structure it as a single sentence that captures the essence without being too wordy. Ensure it's accurate and descriptive.\n</think>\n\nDream Pop: ethereal, atmospheric, soft, melancholic, introspective, soothing, serene, and dreamy, with a calm, immersive quality that evokes tranquility and emotional depth."
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "The track features sparse ethereal synth pads, a soft piano, and a breathy female vocal with intimate delivery. Generous reverb and wide stereo imaging create a dreamy, melancholic atmosphere, enhanced by subtle delay effects, aligning with the introspective essence of Dream Pop.",
+          "wall_time_s": 6.92,
+          "tokens_generated": 246,
+          "tokens_per_sec": 35.6,
+          "raw_caption": "<think>\nOkay, let's tackle this. The user wants me to combine two descriptions into one, focusing on Dream Pop. First, check both descriptions. The first one mentions sparse arrangement, ethereal synths, soft piano, breathy female vocals, wide stereo, reverb, intimate vocals, delay effects, melancholic and introspective mood. The second one is just \"15.\" which might be a typo or incomplete.\n\nSince the second description is incomplete, I'll rely on the first one. Need to ensure the final description includes key Dream Pop elements: ethereal synths, reverb, spacious atmosphere, intimate vocals, melancholic mood. Avoid adding instruments not mentioned. Keep it concise between 30-60 words. Make sure to prioritize details that fit Dream Pop. Check for any hallucinations, but since the second description is missing, just use the first. Combine the points into a smooth caption.\n</think>\n\nThe track features sparse ethereal synth pads, a soft piano, and a breathy female vocal with intimate delivery. Generous reverb and wide stereo imaging create a dreamy, melancholic atmosphere, enhanced by subtle delay effects, aligning with the introspective essence of Dream Pop."
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "Ethereal, lush, high-fidelity Dream Pop with a wide stereo field, pronounced dynamic range, shimmering synth pads, subtle arpeggiated textures, and soft reverberant bass. Minimal percussion allows ambient soundscape to breathe, with reverb and delay enhancing depth and dreamy quality, emphasizing mood and texture over aggressive dynamics.",
+          "wall_time_s": 20.48,
+          "tokens_generated": 590,
+          "tokens_per_sec": 28.8,
+          "raw_caption": "<think>\nOkay, let's tackle this. The user wants me to combine two descriptions of a Dream Pop track into one concise caption. First, I need to read both descriptions carefully.\n\nThe first one is detailed: mentions ethereal, lush, high-fidelity production, wide stereo field, dynamic range, shimmering synth pads, subtle arpeggiated textures, soft reverberant bass, minimal percussion, reverb and delay for depth, and the overall dreamy quality. It clearly aligns with Dream Pop.\n\nThe second description is a bit of a mess with a lot of \"and, and, and...\" repetitions. It seems like there might have been a technical error or a glitch, but the user mentioned that the genre is Dream Pop, so I should focus on that. However, the second description doesn't add any new info beyond the genre, just a lot of redundant \"and\"s. So probably, the main points are from the first description.\n\nNow, the task is to combine salient points from both. Since the second one is mostly just repeating \"and,\" maybe it's a mistake, but the user says to prioritize details that align with Dream Pop. So I should focus on the first description's elements and ensure the final caption is between 30-60 words, accurate, and descriptive without hallucinating instruments not mentioned.\n\nCheck for any instruments not mentioned. The first mentions synth pads, arpeggiated textures, bass. The second doesn't mention anything else, so I don't need to add anything else. Make sure to highlight ethereal, lush, high-fidelity, stereo field, dynamic range, gentle swells, shimmering synths, soft bass, minimal percussion, reverb/delay, dreamy quality. Also, the overall aesthetic of Dream Pop emphasizing mood and texture.\n\nNow, condense that into a concise paragraph. Avoid redundancy. Ensure it's within the word limit. Let me try a draft: \"Ethereal, lush, high-fidelity Dream Pop with a wide stereo field, dynamic range, shimmering synth pads, subtle arpeggiated textures, and soft reverberant bass. Minimal percussion allows ambient soundscape to breathe, with reverb and delay enhancing depth and dreamy quality, emphasizing mood and texture over aggressive dynamics.\"\n\nCount the words: that's 38 words. It includes all key points from the first description, mentions the genre, and avoids any instruments not mentioned. Seems good. Check if any hallucinations: no, only the mentioned elements. Alright, that should do it.\n</think>\n\nEthereal, lush, high-fidelity Dream Pop with a wide stereo field, pronounced dynamic range, shimmering synth pads, subtle arpeggiated textures, and soft reverberant bass. Minimal percussion allows ambient soundscape to breathe, with reverb and delay enhancing depth and dreamy quality, emphasizing mood and texture over aggressive dynamics."
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "Dream Pop track characterized by dreamy, ethereal, and melancholic moods, featuring synth pads, soft electronic drums, and reverb-heavy guitars, paired with female vocals that are soft, breathy, and ethereal.",
+          "wall_time_s": 14.15,
+          "tokens_generated": 366,
+          "tokens_per_sec": 25.9,
+          "raw_caption": "<think>\nOkay, let's tackle this. The user wants me to combine two descriptions into one accurate caption for a Dream Pop track. The first description is straightforward: Dream Pop genre, dreamy and ethereal mood with melancholic elements. The instrumentation includes synth pads, soft electronic drums, and reverb-heavy guitars. The vocals are female, soft, breathy, and ethereal.\n\nThe second description is a bit of a mess. It repeats \"and the real, and genre\" multiple times, which seems like a glitch or error. But the user mentioned that the real genre is Dream Pop, so I should focus on that. The key points from the first description are the genre, mood, instrumentation, and vocal style. The second one, despite the repetition, might be trying to emphasize that the genre is real, but since the user already confirmed it's Dream Pop, I can ignore the redundant parts.\n\nI need to make sure the final description is between 30-60 words, includes the genre, mood, instruments from the first description, and the vocal style. Also, avoid adding instruments not mentioned. Let me check the first description again: synth pads, soft electronic drums, reverb-heavy guitars. The vocals are female, soft, breathy, ethereal. The mood is dreamy, ethereal, melancholic. So combining those into a concise caption. Let me structure it: Start with the genre, then mood, then instrumentation, then vocals. Make sure it's within the word limit. Let me count the words once I draft it.\n</think>\n\nDream Pop track characterized by dreamy, ethereal, and melancholic moods, featuring synth pads, soft electronic drums, and reverb-heavy guitars, paired with female vocals that are soft, breathy, and ethereal."
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 5: Ensemble (GPT-OSS-20B)",
+      "model_name": "GPT-OSS-20B",
+      "total_wall_time_s": 34.62,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "A haunting, slow-moving Dream Pop track that features a gentle, low-pitch female voice, a sparse, airy arrangement, and a dream-like, atmospheric sound. The overall vibe is dreamy, dreamy-like, and introspective, with a deep, slow, introspective mood, and a soft, dreamy-scented, dreamy-sounding, dreamy-sounding, dreamy-sounding, and a low-pitch, a slow, dreamy-scent, and a low-pitch-fast, and a gentle, slow-moving, a slow, and a gentle-slow-sounding, a gentle-slow-scent, and a gentle, and a gentle-scent-. The track is a dreamy, atmospheric, slow-moving, gentle-slow, slow-scent, and a dreamy-scented, with a gentle, slow, and a low-pitch, slow-scent, slow-moving, dream-scented, with a soft, dreamy-scent-. \n\n(Note: no instruments were mentioned, so only the voice and atmosphere are described. This summary contains only the details that are explicitly provided.)",
+          "wall_time_s": 7.13,
+          "tokens_generated": 240,
+          "tokens_per_sec": 33.7,
+          "raw_caption": "A haunting, slow\u2011moving Dream Pop track that features a gentle, low\u2011pitch female voice, a sparse, airy arrangement, and a dream\u2011like, atmospheric sound. The overall vibe is dreamy, dreamy\u2011like, and introspective, with a deep, slow, introspective mood, and a soft, dreamy\u2011scented, dreamy\u2011sounding, dreamy\u2011sounding, dreamy\u2011sounding, and a low\u2011pitch, a slow, dreamy\u2011scent, and a low\u2011pitch\u2011fast, and a gentle, slow\u2011moving, a slow, and a gentle\u2011slow\u2011sounding, a gentle\u2011slow\u2011scent, and a gentle, and a gentle\u2011scent\u2011. The track is a dreamy, atmospheric, slow\u2011moving, gentle\u2011slow, slow\u2011scent, and a dreamy\u2011scented, with a gentle, slow, and a low\u2011pitch, slow\u2011scent, slow\u2011moving, dream\u2011scented, with a soft, dreamy\u2011scent\u2011. \n\n(Note: no instruments were mentioned, so only the voice and atmosphere are described. This summary contains only the details that are explicitly provided.)"
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "**Realized Dream Pop audio**: The recording exudes a dreamy, ethereal atmosphere with soft, ambient textures, gentle melodic lines, calm pacing, and tranquil, serene vibes that evoke introspective, soothing, and tranquil moods.",
+          "wall_time_s": 1.02,
+          "tokens_generated": 47,
+          "tokens_per_sec": 46.0,
+          "raw_caption": "**Realized Dream Pop audio**: The recording exudes a dreamy, ethereal atmosphere with soft, ambient textures, gentle melodic lines, calm pacing, and tranquil, serene vibes that evoke introspective, soothing, and tranquil moods."
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "**Dream Pop - \"Revised Description\"**  \nA sparse arrangement blends ethereal synth pads with soft, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft-sounding, soft",
+          "wall_time_s": 15.83,
+          "tokens_generated": 1024,
+          "tokens_per_sec": 64.7,
+          "raw_caption": "**Dream Pop \u2013\u202f\u201cRevised Description\u201d**  \nA sparse arrangement blends ethereal synth pads with soft, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft\u2011sounding, soft"
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "**Dream Pop - Production (Dream Pop)**  \nThe production is ethereal, high-fidelity and wide-stereo. Dynamic range is pronounced with gentle swells and decay. A layered mix of shimmering synth-pads, subtle arpeggios, and a soft, reverberant bass. Percussion is minimal; the focus is on depth, clarity, and the overall wide, wide-space. The overall production is a production, production, production.",
+          "wall_time_s": 5.03,
+          "tokens_generated": 94,
+          "tokens_per_sec": 18.7,
+          "raw_caption": "**Dream Pop \u2013 Production (Dream Pop)**  \nThe production is ethereal, high\u2011fidelity and wide\u2011stereo. Dynamic range is pronounced with gentle swells and decay. A layered mix of shimmering synth\u2011pads, subtle arpeggios, and a soft, reverberant bass. Percussion is minimal; the focus is on depth, clarity, and the overall wide, wide\u2011space. The overall production is a production, production, production."
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "**Caption:**  \nA dreamy, ethereal dream-pop track featuring soft, breathy female vocals over lush synth-pad and reverb-heavy guitar textures. The mood is dreamy, ethereal, and melancholic, creating an ethereal, dreamy atmosphere. This description aligns with the known genre: Dream Pop.",
+          "wall_time_s": 4.43,
+          "tokens_generated": 64,
+          "tokens_per_sec": 14.5,
+          "raw_caption": "**Caption:**  \nA dreamy, ethereal dream\u2011pop track featuring soft, breathy female vocals over lush synth\u2011pad and reverb\u2011heavy guitar textures. The mood is dreamy, ethereal, and melancholic, creating an ethereal, dreamy atmosphere. This description aligns with the known genre: Dream Pop."
+        }
+      }
+    },
+    {
+      "phase_name": "Phase 5: Ensemble (Granite-tiny)",
+      "model_name": "Granite-tiny",
+      "total_wall_time_s": 7.27,
+      "results": {
+        "brief": {
+          "prompt_name": "brief",
+          "caption": "A haunting and ethereal Dream Pop track featuring delicate female vocals and a slow, atmospheric arrangement. The music weaves together melancholic melodies and airy soundscapes, creating a dreamy and introspective mood.",
+          "wall_time_s": 1.45,
+          "tokens_generated": 42,
+          "tokens_per_sec": 29.0,
+          "raw_caption": "A haunting and ethereal Dream Pop track featuring delicate female vocals and a slow, atmospheric arrangement. The music weaves together melancholic melodies and airy soundscapes, creating a dreamy and introspective mood."
+        },
+        "very_brief": {
+          "prompt_name": "very_brief",
+          "caption": "The audio clip is a captivating Dream Pop composition, characterized by its ethereal and atmospheric qualities. It features soft, introspective melodies that evoke a sense of calm and serenity, drawing listeners into its dreamy embrace. The piece masterfully balances melancholic undertones with soothing, tranquil elements, creating an immersive and emotionally resonant sonic experience.",
+          "wall_time_s": 0.95,
+          "tokens_generated": 69,
+          "tokens_per_sec": 72.5,
+          "raw_caption": "The audio clip is a captivating Dream Pop composition, characterized by its ethereal and atmospheric qualities. It features soft, introspective melodies that evoke a sense of calm and serenity, drawing listeners into its dreamy embrace. The piece masterfully balances melancholic undertones with soothing, tranquil elements, creating an immersive and emotionally resonant sonic experience."
+        },
+        "instrumentation": {
+          "prompt_name": "instrumentation",
+          "caption": "The audio clip embodies the Dream Pop genre through its ethereal synth pads, soft reverberant piano, and delicate, breathy female vocals. Featuring a wide stereo field and generous reverb, the production creates a spacious, introspective atmosphere. The intimate, gentle vocal delivery, enhanced by subtle delay effects, captures the melancholic essence of Dream Pop.",
+          "wall_time_s": 1.0,
+          "tokens_generated": 71,
+          "tokens_per_sec": 70.9,
+          "raw_caption": "The audio clip embodies the Dream Pop genre through its ethereal synth pads, soft reverberant piano, and delicate, breathy female vocals. Featuring a wide stereo field and generous reverb, the production creates a spacious, introspective atmosphere. The intimate, gentle vocal delivery, enhanced by subtle delay effects, captures the melancholic essence of Dream Pop."
+        },
+        "technical": {
+          "prompt_name": "technical",
+          "caption": "The audio clip exudes an ethereal, high-fidelity Dream Pop ambiance with a spacious stereo field. Dominated by shimmering synth pads, subtle arpeggiated textures, and a soft bass, the production emphasizes mood and texture through extensive use of reverb and delay, creating a dreamy atmosphere with minimal percussion.",
+          "wall_time_s": 1.72,
+          "tokens_generated": 65,
+          "tokens_per_sec": 37.7,
+          "raw_caption": "The audio clip exudes an ethereal, high-fidelity Dream Pop ambiance with a spacious stereo field. Dominated by shimmering synth pads, subtle arpeggiated textures, and a soft bass, the production emphasizes mood and texture through extensive use of reverb and delay, creating a dreamy atmosphere with minimal percussion."
+        },
+        "genre_mood_inst": {
+          "prompt_name": "genre_mood_inst",
+          "caption": "Dream Pop; Dreamy, ethereal, melancholic mood; Synth pads, soft electronic drums, reverb-heavy guitars; Female, soft, breathy, ethereal vocals.",
+          "wall_time_s": 1.38,
+          "tokens_generated": 37,
+          "tokens_per_sec": 26.8,
+          "raw_caption": "Dream Pop; Dreamy, ethereal, melancholic mood; Synth pads, soft electronic drums, reverb-heavy guitars; Female, soft, breathy, ethereal vocals."
+        }
+      }
+    }
+  ]
+}

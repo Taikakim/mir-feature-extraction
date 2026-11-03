@@ -1,0 +1,419 @@
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1993/VA_-_Dragonfly_Project_II_Trance-1993-gEm/02-genetic_-_trancemission-gem.mp3	<->	Genetic - Trancemission
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1993/X-Dream_-_Trip_To_Trancesylvania-1993-OiG/03_The_5th_Dimension_(Live_In_Paris)-OiG.mp3	<->	X-Dream - The 5th Dimension (live in Paris)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/Cosmic_Baby_-_Stellar_Supreme-(MFS7033)-WEB-1994-JUSTiFY_iNT/01-cosmic_baby_-_the_space_track-justify.mp3	<->	Cosmic Baby - The Space Track
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/Cosmic_Baby_-_Stellar_Supreme-(MFS7033)-WEB-1994-JUSTiFY_iNT/16-cosmic_baby_-_the_space_track_(ambient_version___prev._unreleased)-justify.mp3	<->	Cosmic Baby - The Space Track
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/Cosmic_Baby_-_Stellar_Supreme-(MFS7033)-WEB-1994-JUSTiFY_iNT/18-cosmic_baby_-_the_space_track_(vinyl_version)-justify.mp3	<->	Cosmic Baby - The Space Track
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/VA_-_Order_Odonata_1-(HQ)-(BFLCD13)-1994-ZAiK_iNT/07-slinky_wizard_-_slinky_wizard.mp3	<->	Slinky Wizard - Slinky Wizard
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/VA_-_Psychedelic_Techno_Hard_Trance_Vol2-1994-gEm/06-man_with_no_name_-_energy_level_137-gem.mp3	<->	Man With No Name - Energy Level
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/VA_-_Psychedelic_Techno_Hard_Trance_Vol2-1994-gEm/07-prana_-_baraka-gem.mp3	<->	Prana - Baraka
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/VA_-_Psychedelic_Techno_Hard_Trance_Vol2-1994-gEm/10-silver_and_steel_-_we_can_build_the_future-gem.mp3	<->	Silver & Steel - We Can Build The Future
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_Eleven-(TR011)-Vinyl-1994-NCR/01-x-dream_-_eleven-ncr.mp3	<->	X - Dream - Eleven
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_Eleven-(TR011)-Vinyl-1994-NCR/02-x-dream_-_eleven_(scape)-ncr.mp3	<->	X - Dream - Eleven
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_Eleven-(TR011)-Vinyl-1994-NCR/03-x-dream_-_eleven_(monodrive)-ncr.mp3	<->	X - Dream - Eleven
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_The_Frog_(2)-(1994)-PBR/01-X-Dream_-_The_Frog_(Orginal)-pbr.mp3	<->	X - Dream - The Frog
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_The_Frog_(2)-(1994)-PBR/02-X-Dream_-_The_Frog_(Morphem_RMX)-pbr.mp3	<->	X - Dream - The Frog
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_This-(TR010)-Vinyl-1994-NCR/01-x-dream_-_this_(cycle)-ncr.mp3	<->	X - Dream - This
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_This-(TR010)-Vinyl-1994-NCR/02-x-dream_-_this-ncr.mp3	<->	X - Dream - This
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1994/X-Dream_-_This-(TR010)-Vinyl-1994-NCR/03-x-dream_-_this_(acid_phase)-ncr.mp3	<->	X - Dream - This
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/DJ_Cosmix_And_Etnica_-_Kumba_Mela_EP-1995-gEm/01-DJ_Cosmix_and_Etnica-Kumba_Mela-gEm.mp3	<->	DJ Cosmix - Kumba Mela
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Elysium_-_Dance_For_The_Celestial_Beings-1995-MS/05-Elysium_-_Keep_It_Cool-MS.mp3	<->	Elysium - Keep It Cool
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Hallucinogen_-_LSD_Live_Mix-(BFLT_29)-Vinyl-1995-AuM/b1-hallucinogen_-_lsd_ls_doof_remix-aum.mp3	<->	Hallucinogen - LSD (LS Doof remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Hallucinogen_-_LSD_Live_Mix-(BFLT_29)-Vinyl-1995-AuM/b2-hallucinogen_-_lsd_original_version-aum.mp3	<->	Hallucinogen - LSD
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Interlect_3000_-_Gravitation-(PTM07)-VLS-1995-NCR/01-interlect_3000_-_gravitation_(sundog_remix)-ncr.mp3	<->	Interlect 3000 - Gravitation
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Interlect_3000_-_Gravitation-REPACK-(PTM07)-Vinyl-1995-NCR/01-interlect_3000_-_gravitation_(sundog_remix)-ncr.mp3	<->	Interlect 3000 - Gravitation
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Lunar_Cycle-CDM-1995-gEm/02_man_with_no_name_-_neuro_tunnel-gem.mp3	<->	Man With No Name - Treacle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Lunar_Cycle-CDM-1995-gEm/03_man_with_no_name_-_sly-ed-gem.mp3	<->	Man With No Name - Sly - ed
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Paint_A_Picture-CDS-1995-MS/01-man_with_no_name-paint_a_picture_(vocal_mix)-ms.mp3	<->	Man With No Name - Treacle
+0.88	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Paint_A_Picture-CDS-1995-MS/03-man_with_no_name-floor-essence_(another_mix)-ms.mp3	<->	Man With No Name - Floor - essence (Dayglo Mix)
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Paint_A_Picture_And_Floor-Essence-(EP)-1995-fLp_iNT/01-man_with_no_name_-_paint_a_picture_(vocal_mix)-fLp.mp3	<->	Man With No Name - Treacle
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Paint_A_Picture_And_Floor-Essence-(EP)-1995-fLp_iNT/02-man_with_no_name_-_paint_a_picture_(colourama_dub)-fLp.mp3	<->	Man With No Name - Treacle
+0.88	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Man_With_No_Name_-_Paint_A_Picture_And_Floor-Essence-(EP)-1995-fLp_iNT/03-man_with_no_name_-_floor-essence_(another_mix)-fLp.mp3	<->	Man With No Name - Floor - essence (Dayglo Mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Psychaos_-_Science_Fiction-EP-1995-gEm/01-psychaos_-_science_fiction-gem.mp3	<->	Psychaos - Psychaos
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Psychaos_-_Science_Fiction-EP-1995-gEm/02-psychaos_-_they_tried_to_grab_me-gem.mp3	<->	Psychaos - They Tried to Grab Me
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Razors_Edge_-_Tribal_Sunrise_Technosomy_Rmxs-EP-1995-gEm/01-razors_edge_-_tribal_sunrise_technossomy_alpha_rmx-gem.mp3	<->	Razors Edge - Tribal Sunrise (Technossomy remix)
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Razors_Edge_-_Tribal_Sunrise_Technosomy_Rmxs-EP-1995-gEm/02-razors_edge_-_tribal_sunrise_technossomy_beta_rmx-gem.mp3	<->	Razors Edge - Tribal Sunrise (Technossomy remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sheyba_-_Flying_Rhino_3-1995-gEm/01-sheyba-ancient_lands-gEm.mp3	<->	Sheyba - Ancient Lands
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sheyba_-_Flying_Rhino_3-1995-gEm/02-sheyba-into_the_4th_dimension-gEm.mp3	<->	Sheyba - Into the 4th Dimension
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/01-Sonic_Sufi_-_Sharmodular-pbr.mp3	<->	Sonic Sufi - Sharmodular
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/02-Sonic_Sufi_-_Macro_Mythos-pbr.mp3	<->	Sonic Sufi - Macro Mythos
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/03-Sonic_Sufi_-_Optimum_Flux-pbr.mp3	<->	Sonic Sufi - Optimum Flux
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/04-Sonic_Sufi_-_Sacramental-pbr.mp3	<->	Sonic Sufi - Sacramental
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/08-Sonic_Sufi_-_Yamanotenoia-pbr.mp3	<->	Sonic Sufi - Yamanotenoia
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/09-Sonic_Sufi_-_Wiggy_Watsusee-pbr.mp3	<->	Sonic Sufi - Wiggy Watusee
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Sonic_Sufi_-_Sacramental-(1995)-PBR/10-Sonic_Sufi_-_Neuro_Tribe-pbr.mp3	<->	Sonic Sufi - Neuro Tribe
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Spectral_-_Blue_Room_004-VLS-1995-gEm/01-spectral_-_kundalini-gem.mp3	<->	Spectral - Kundalini
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Spectral_-_Blue_Room_004-VLS-1995-gEm/02-spectral_-_moonstone-gem.mp3	<->	spectral - moonstone
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/The_Infinity_Project_-_Psychotools-(Spirit_Zone_4003)-VLS-1995-AuM/a-the_infinity_project_-_telepathy-aum.mp3	<->	The Infinity Project - Telepathy
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/The_Infinity_Project_-_Psychotools-(Spirit_Zone_4003)-VLS-1995-AuM/b-the_infinity_project_-_binary_neuronaut-aum.mp3	<->	The Infinity Project - Binary Neuronaut
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/The_Infinity_Project_-_Stimuli-CDS-1995-gEm/02-the_infinity_project_-_stimuli_(man_with_no_name_mix)-gem.mp3	<->	The Infinity Project - Stimuli
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Blue_Room_002-VLS-1995-gEm/01-total_eclipse_-_le_lotus_bleu_remix-gem.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/01-Total_Eclipse_-_Hit_and_Run-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/03-Total_Eclipse_-_Age_of_Reason-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/05-Total_Eclipse_-_Ms_Frankenstein-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/07-Total_Eclipse_-_Le_Lotus_Bleu-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/08-Total_Eclipse_-_Bad_Data-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/10-Total_Eclipse_-_Nautilus-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Delta_Aquarids-1995-PTP/11-Total_Eclipse_-_Delta-PTP.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Total_Eclipse_-_Toxic_Catepillar-EP-1995-gEm/02-total_eclipse_-_far_from_speech-gem.mp3	<->	Total Eclipse - Total Eclipse
+0.71	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/Transwave_-_The_Outerspace-EP-1995-gEm/02-journey_in_the_outerspace_(remix)-gem.mp3	<->	Transwave - A Journey in the Outerspace (Remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Accidental_Occidentalism-(SYMB011)-Vinyl-1995-GOA_INT/01-breach_of_space_-_two_mad_men-goa.mp3	<->	Breach of Space - Two Mad Men
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Balagan_1995-Psytopia/01-mfg_-_desert_sun.mp3	<->	MFG - Desert Sun (Original)
+0.88	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Boyd_in_the_Void-1995-Noos/04_Green_Nuns_of_the_Revolution_-_Atomic_Armadillo-Noos.mp3	<->	Green Nuns of the Revolution - Atomic Armadillo (The Fluffening)
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Cyber_Trance-2CD-1995-fLp/103-synchro_-_chinese_whispers-fLp.mp3	<->	Synchro - Chinese Whispers (Remastered)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Cyber_Trance-2CD-1995-fLp/105-green_nuns_of_the_revolution_-_conflict-fLp.mp3	<->	Green Nuns of the Revolution - Conflict
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Cyber_Trance-2CD-1995-fLp/106-salamander_-_tempest_(union_jack_remix)-fLp.mp3	<->	Salamander - Tempest (Union Jack remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Distance To Goa 1 (1995) FLAC/02-Slinky_Wizards_-_Wizard-QSi.flac	<->	Slinky Wizard - Slinky Wizard
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Distance To Goa 1 (1995) FLAC/04-Total_Eclipse_-_Far_Beyond_Speech-QSi.flac	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Distance To Goa 2 (1995) FLAC/04. Sourmash - The Blessing (In Disguise).flac	<->	Sourmash - The Blessing
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Distance To Goa 2 (1995) FLAC/10. The Source Experience - Synaesthesia.flac	<->	The Source Experience - Cortex
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Dream_Injection_Vol_1-2CD-(SPV089-38382)-1995-NCR_INT/206-juno_reactor_-_high_energy_protons_(orion_mix)-ncr.mp3	<->	Juno Reactor - High Energy Protons
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Global_Psychedelic_Trance_Vol.1-1995-mtw/03-the_infinity_project_-_telepathy-mtw.mp3	<->	The Infinity Project - Telepathy
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Global_Psychedelic_Trance_Vol.1-1995-mtw/07-the_infinity_project_-_binary_neuronaut-mtw.mp3	<->	The Infinity Project - Binary Neuronaut
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Goa_Vibes_Vol.1-1995-PTP/03-Spectral_-_Kundalini-PTP.mp3	<->	Spectral - Kundalini
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Indian_Beats-1995-gEm/03_climax_absolute_-_croufiouse-gem.mp3	<->	Climax Absolute - Croufiouse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Indian_Beats-1995-gEm/05_sheyba_-_into_the_4th_dimension-gem.mp3	<->	Sheyba - Into the 4th Dimension
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Indian_Beats-1995-gEm/07_mindfield_-_lets_get_stoned_and_watch_the_freaks-gem.mp3	<->	Mindfield - Lets Get Stoned and Watch the Freaks
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Indian_Beats-1995-gEm/09_infinity_project_-_stimuli-gem.mp3	<->	The Infinity Project - Stimuli
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Indian_Beats-1995-gEm/11_slinky_wizard_-_anytime-gem.mp3	<->	Slinky Wizard - Slinky Wizard
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Nataraja_Vol.1-1995-MS/06-synchro_-_colourblind_shellfish-ms.mp3	<->	Synchro - Colourblind Shellfish (Remastered)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Techno_For_Tibet_VOL.1-1995-mLp/04-Total_Eclipse_-Kalevala-mLp.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_The_Yellow_LP-1995-gEm/09_the_infinity_project_-_uforica-gem.mp3	<->	The Infinity Project - Uforica
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Tribal_Science_Concept_in_Dance-(DICLP_124)-2LP-1995-AuM/a1-universal_sound_-_charged-aum.mp3	<->	Universal Sound - Charged
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Tribal_Science_Concept_in_Dance-(DICLP_124)-2LP-1995-AuM/a2-universal_sound_-_asteroids-aum.mp3	<->	Universal Sound - Asteroids
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Tribal_Science_Concept_in_Dance-(DICLP_124)-2LP-1995-AuM/b2-prana_-_fiesta-aum.mp3	<->	Prana - Fiesta
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Tribal_Science_Concept_in_Dance-(DICLP_124)-2LP-1995-AuM/c1-the_infinity_project_-_ego_shredder-aum.mp3	<->	The Infinity Project - Ego Shredder
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Tribal_Science_Concept_in_Dance-(DICLP_124)-2LP-1995-AuM/c2-the_infinity_project_-_squidgy_atomica-aum.mp3	<->	The Infinity Project - Squidgy Atomica
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1995/VA_-_Tribal_Science_Concept_in_Dance-(DICLP_124)-2LP-1995-AuM/d1-psychaos_-_psychaos-aum.mp3	<->	Psychaos - Psychaos
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Acti-Vision_-_Let_The_Rhythm_Take_Control_96-(SPV055-26793)-CDM-1996-5thDensity/02-acti-vision_-_let_the_rhythm_take_control_96_(out_of_control_radio_cut)-5thdensity.mp3	<->	Jaia - Out Of Control
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Astral_Projection_-_The_Astral_Files-1996-PTP/07-Astral_Projection_-_Time_Began_With_The_Universe_[The_End_Of_Time_Remix]-Psytopia.mp3	<->	The Erm - Astral Projection
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Astral_Projection_-_Trust_in_Trance_3-1996-PTP/03-Astral_Projection_-_The_Feelings-Psytopia.mp3	<->	The Erm - Astral Projection
+0.86	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Bass_Chakra_-_230.000_Miles_EP-Vinyl-1996-NRG/01_bass_chakra_-_230.000_miles_initiation_mix-nrg.mp3	<->	Bass Chakra - 230,000 Miles (Inspire mix)
+0.86	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Bass_Chakra_-_230.000_Miles_EP-Vinyl-1996-NRG/02_bass_chakra_-_230.000_miles_inner_mix-nrg.mp3	<->	Bass Chakra - 230,000 Miles (Inspire mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Bass_Chakra_-_230.000_Miles_EP-Vinyl-1996-NRG/03_bass_chakra_-_230.000_miles_inspire_mix-nrg.mp3	<->	Bass Chakra - 230,000 Miles (Inspire mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Breach_of_Space_Pleiadians_-_Accidental_Occidentalism-(SYMB011)-VLS-1996-AuM/a-breach_of_space_-_two_mad_men-aum.mp3	<->	Breach of Space - Two Mad Men
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Dimension_5_-_Blue_Pyramid_Purple_Om-(INTA_02)-VLS-1996-AuM/a-dimension_5_-_blue_pyramid-aum.mp3	<->	Dimension 5 - Blue Pyramid
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Doof_-_Mars_Needs_Women_Remix-(TIP018)-VLS-1996-NCR/01-doof_-_mars_needs_women_(remix)-ncr.mp3	<->	Doof - Mars Needs Women
+0.78	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Eat_Static_-_Bony_Incus-(Vinyl)-1996-fLp/03-eat_static_-_bony_incus_(shape_head_mix)-fLp.mp3	<->	Eat Static - Bony Incus (Shape Head Mix) [2021 Remaster]
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Johann_-_New_Kicks-CDS-1996-MS/04-johann-new_kicks_(new_trance_mix)-ms.mp3	<->	Johann - New Kicks (Goa mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Kaaya_-_Braindance-EP-1996-gEm/01-kaaya_-_braindance-gem.mp3	<->	Kaaya - Braindance
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Kaaya_-_Braindance-EP-1996-gEm/02-kaaya_-_ormazd-gem.mp3	<->	Kaaya - Ormazd
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Koxbox_-_stratosfear-vinyl-(1996)-eGs/101-koxbox_-_stratosfear-egs.mp3	<->	Koxbox - Stratosfear
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Man_with_No_Name_-_Moment_of_Truth-(DICLP_125)-2LP-1996-AuM/d2-man_with_no_name_-_cosmic_echoes-aum.mp3	<->	Man With No Name - Cosmic Echoes
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Manmademan_-_Hex-VLS-1996-gEm/02-man_made_man_-_elevator-gem.mp3	<->	Man Made Man - Elevator
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Messiah_-_Messiah-EP-1996-gEm/02-messiah_-_first_message-gem.mp3	<->	messiah - First Message
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Mfg_-_symbiosis_14-vinyl-(1996)-eGs/201-mfg_-_desert_sun-egs.mp3	<->	MFG - Desert Sun (Original)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Ominus_-_Acid_Tester_(KR005)-Vinyl-1996-gEm/01-ominus_-_acid_tester-gem.mp3	<->	Ominus - Acid Tester
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Ominus_-_Acid_Tester_(KR005)-Vinyl-1996-gEm/03-ominus_-_acid_tester_peyote_mix-gem.mp3	<->	Ominus - Acid Tester
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Pleiadians_-_Pleiadians_EP-1996-gEm/01-pleiadians_-_jungle_trax-gem.mp3	<->	Pleiadians - Pleiadians
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Pleiadians_-_Pleiadians_EP-1996-gEm/02-pleiadians_-_zeta_reticuli-gem.mp3	<->	Pleiadians - Pleiadians
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Prana-Primal_Orbit-EP-1996-OND/01-prana-a1_primal_orbit(original_mix)-ond.mp3	<->	Prana - Primal Orbit
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Prana-Primal_Orbit-EP-1996-OND/02-prana-a2_primal_orbit((tribal_trance_mix)-ond.mp3	<->	Prana - Primal Orbit (Tribal trance mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Psychonauts - Shadows Of The Moon-ECH001-Vinyl-1996-gEm/01-psychonauts_-_shadows_of_the_moon-gem.mp3	<->	Psychonauts - Shadows of the Moon
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Shakta_-_Lepton_Head-EP-1996-gEm/02-shakta_-_tri_kay-gem.mp3	<->	Shakta - Tri Kay
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Shakta_-_Psychic_Deli_004-VLS-1996-gEm/01-shakta_-_amber_mantra-gem.mp3	<->	Shakta - Amber Mantra
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_A_Party_Is_For_Life_Not_Just_For_Xmas-1999-MS/02-conspiracy_theory_-_project_oblivion-ms.mp3	<->	Conspiracy Theory - Project Oblivion
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_A_Taste_of_Goa_Trance-Retail-1996-PHS/03-Transwave_-_Land_of_Freedom-PHS.mp3	<->	Transwave - Land of Freedom
+0.88	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_A_Taste_of_Goa_Trance-Retail-1996-PHS/07-Green_Nuns_of_the_Revolution_-_Atomic_Armadillo-PHS.mp3	<->	Green Nuns of the Revolution - Atomic Armadillo (The Fluffening)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Aja_Huasca-2CD-1996-gEm/101_cydonia_-_freakshow-gem.mp3	<->	Cydonia - Freakshow
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Aja_Huasca-2CD-1996-gEm/105_ux_-_life_support_technology-gem.mp3	<->	UX - Life Support Technology
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Balagan-1996-MS/04-chakra_-_hallucinator-ms.mp3	<->	Chakra - Hallucinator
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Cult_1_-_A_Miracle_Summer_Breeze-1996-fLp_iNT/04-tufaan_-_probe_(green_nuns_of_the_revolution_rmx)-fLp.mp3	<->	Tufaan - Probe
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Cult_2_-_A_Miracle_Summer_Breeze-1996-fLp_iNT/01-planet_b.e.n._-_trippy_future_garden_(part_ii)-fLp.mp3	<->	Planet B.E.N. - Trippy Future Garden
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Cult_2_-_A_Miracle_Summer_Breeze-1996-fLp_iNT/07-manmademan_-_the_great_seat-fLp.mp3	<->	ManMadeMan - The Great Seat
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Cyber_Trance_2-1996-fLp/08-prana_-_primal_orbit-fLp.mp3	<->	Prana - Primal Orbit
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Cyber_Trance_3-1996-fLp/03-cydonia_-_freakshow-fLp.mp3	<->	Cydonia - Freakshow
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Cyber_Trance_3-1996-fLp/09-moonweed_-_telepath-fLp.mp3	<->	Moonweed - Telepath
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Deck_Wizards_-_Tsuyoshi_Suzuki_-_Core-1996-PTP/04-Technossomy_-_Pyramid-PTP.mp3	<->	Technossomy - Pyramid
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Deck_Wizards_-_Tsuyoshi_Suzuki_-_Core-1996-PTP/06-Deedrah_-_Reveraze-PTP.mp3	<->	Deedrah - Reveraze
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Deck_Wizards_-_Tsuyoshi_Suzuki_-_Core-1996-PTP/07-Koxbox_-_Fuel_On-PTP.mp3	<->	Koxbox - Fuel On
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Deck_Wizards_-_Tsuyoshi_Suzuki_-_Core-1996-PTP/08-Chakra_&_Edi_Mis_-_X_Files_(Monkey_Mix)-PTP.mp3	<->	Chakra & Edi - X File (Monkey mix)
+0.86	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Deck_Wizards_-_Tsuyoshi_Suzuki_-_Core-1996-PTP/10-Bass_Chakra_-_230,000_Miles_(Initiation_Mix)-PTP.mp3	<->	Bass Chakra - 230,000 Miles (Inspire mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Deck_Wizards_-_Tsuyoshi_Suzuki_-_Core-1996-PTP/11-Prana_-_Primal_Orbit_(Tribal_Trance_Mix)-PTP.mp3	<->	Prana - Primal Orbit (Tribal trance mix)
+0.86	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance To Goa 3 - The Gates to Goa Trance (2CD) (1996) FLAC/CD2/06 - Kox Box - Point of No Return (Ionizer Remix).flac	<->	Koxbox - Point of No Return (Ionizer remix)
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance To Goa 3 - The Gates to Goa Trance (2CD) (1996) FLAC/CD2/11 - Man With No Name - Neuro Tunnel.flac	<->	Man With No Name - Treacle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance To Goa 3 - The Gates to Goa Trance (2CD) (1996) FLAC/CD2/13 - Juno Reactor - Rotorblade.flac	<->	Juno Reactor - Rotorblade
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/201-Eat_Static_-_Bony_Incus_(Man_With_No_Name_Mix)-kNAS.mp3	<->	Man With No Name - Treacle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/202-BIC_Featuring_Tristan_-_Vermillion-kNAS.mp3	<->	BIC - Vermillion
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/203-Syb_Unity_Nettwerk_-_Sun_Invaders-kNAS.mp3	<->	Syb Unity Nettwerk - Morphogenesis
+0.9	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/204-Green_Nuns_Of_The_Revolution_-_Two_Vindaloos_&_An_Onion_Bagees-kNAS.mp3	<->	Green Nuns of the Revolution - Two Vindaloos & an Onion Bhagee
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/206-Psychaos_-_Science_Fiction-kNAS.mp3	<->	Psychaos - Psychaos
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/207-Phreaky_-_Tornado-kNAS.mp3	<->	Phreaky - Tornado
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Distance_to_Goa_Vol_04-2cd-1996-knas/210-Hallucinogen_-_Space_Pussy-kNAS.mp3	<->	Hallucinogen - Space Pussy
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Dream_Injection_Vol_2-2CD-(SPVDCD089-38692)-1996-NCR_INT/108-shaolin_wooden_men_-_windscreen_wiper-ncr.mp3	<->	Shaolin Wooden Men - Windscreen Wiper
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Gaia_Vol.1-The_Rebirth-Compiled_By_DJ_Moonchild-2CD-(TR1024CD)-1996-ZAiK_iNT/108-x_dream_-_rain_(morphem_remix).mp3	<->	X - Dream - Rain
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Goa_Trance_Vol_5-1996-gEm/04-cosmosis_-_atomic_funfare-gem.mp3	<->	Cosmosis - Atomic Funfare
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Goa_Trax-1996-MS/01._sheyba_-_ancient_lands-ms.mp3	<->	Sheyba - Ancient Lands
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Heavy_Mental_Music_Vol_._1-(1996)-OiG/01_Cosmosis_-_Danse_Ta_Figure-OiG.mp3	<->	Cosmosis - Dans Ta Figure
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_House_Of_Joy-2CD-Limited_Edition-1996-EMP/102_indoor_-_shiva-emp.mp3	<->	Indoor - Shiva
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_House_Of_Joy-2CD-Limited_Edition-1996-EMP/104_power_source_-_gargamel-emp.mp3	<->	Power Source - Gargamel
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_House_Of_Joy-2CD-Limited_Edition-1996-EMP/105_chakra_and_edi_mis_-_x-file_(the_monkey_mix)-emp.mp3	<->	Chakra & Edi - X File (Monkey mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_House_Of_Joy-2CD-Limited_Edition-1996-EMP/106_encens_-_spiritual_transgression-emp.mp3	<->	Encens - Spiritual Transgression
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_House_Of_Joy-2CD-Limited_Edition-1996-EMP/107_power_source_-_goaway-emp.mp3	<->	Power Source - Goaway
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_House_Of_Joy-2CD-Limited_Edition-1996-EMP/109_green_nuns_of_the_revolution_-_ring_of_fire-emp.mp3	<->	Green Nuns of the Revolution - Fire
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Israels_Psychedelic_Trance-1996-OiG/05_Astral_Projection_Time_Began_with_the_Universe_(Original)-OiG.mp3	<->	The Erm - Astral Projection
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_MDM_Vol.2-Global_Psychedelic_Trance-1996-ECT/05-X-Dream_-_Protoplasm-ECT.mp3	<->	X - Dream - Protoplasm
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Psychedelic_Goa_Core_Vol_1-1996-MS/01-Transwave_-_Trashish-MS.mp3	<->	Transwave - Trashish
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Psychedelic_Goa_Core_Vol_1-1996-MS/06-Encens_-_Infinite_Image-MS.mp3	<->	Encens - Infinite Image
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Psychedelic_Goa_Core_Vol_1-1996-MS/11-Moonweed_-_Telepath-MS.mp3	<->	Moonweed - Telepath
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Pulse_Vol_02_The_2nd_Psychedelic_Chapter-2CD-1996-iNaL/107-cosmosis_-_san_yacid-inal.mp3	<->	Cosmosis - San Yacid
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Pulse_Vol_02_The_2nd_Psychedelic_Chapter-2CD-1996-iNaL/208-sit_on_the_lungi_-_miles_and_smiles-inal.mp3	<->	Sit on the Lungi - Miles And Smiles
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Pure_Goa-2CD-1996-utb/101-psychaos-science_fiction-utb.mp3	<->	Psychaos - Psychaos
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Pure_Goa-2CD-1996-utb/108-soluna-dancing_spirit_(fairy_tale_mix)-utb.mp3	<->	Soluna - Dancing Spirit
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Pure_Goa-2CD-1996-utb/204-prana_and_amanite_fx-black_rain_(blue_planet_corporation_rmx)-utb.mp3	<->	Blue Planet Corporation - Micromega
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Sea_Weed-1996-PsSt/VA_-_The_Mind_Of_Goa-2CD-(CDTOT41)-1996-NCR/106-orichalcum_-_wicked_mille-ncr.mp3	<->	Orichalcum - Wicked Mille
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Sea_Weed-1996-PsSt/VA_-_The_Mind_Of_Goa-2CD-(CDTOT41)-1996-NCR/206-fahrenheit_-_the_awakening-ncr.mp3	<->	Fahrenheit - The Awakening
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Sun_Trip_-_First_Phase_(STCD1)-1996-JA/01-Hallucinogen_-_Lsd_(Doof_Remix)-1996-ja.mp3	<->	Hallucinogen - LSD
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Sun_Trip_-_First_Phase_(STCD1)-1996-JA/09-Tufaan_-_Probe_(Green_Nuns_of_the_Revolution_Remix)-1996-ja.mp3	<->	Tufaan - Probe
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Sun_Trip_-_Second_Phase-(2CD)-1996-ATM/110-power_source_-_gargamel-atm.mp3	<->	Power Source - Gargamel
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Sun_Trip_-_Second_Phase-(2CD)-1996-ATM/111-empirion_-_narcotic_influence_(dave_clarke_mix)-atm.mp3	<->	Empirion - Narcotic Influence II
+0.88	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Suntrance_Goa_96-(CDTOT38)-1996-NCR/02-green_nuns_of_the_revolution_-_atomic_armadillo-ncr.mp3	<->	Green Nuns of the Revolution - Atomic Armadillo (The Fluffening)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_The_Language_Of_Light-1996-gEm/05-the_nommos_-_po_tolo_(b_sirius_mix)-gem.mp3	<->	The Nommos - Po Tolo (B Sirius Mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_The_Truth_Of_Communication-1996-PTP/01-Pleiadians_-_Time_Dilation-PTP.mp3	<->	Pleiadians - Pleiadians
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_The_Truth_Of_Communication-1996-PTP/02-Astral_Projection_-_Time_Began_With_The_Universe_(another_Time_Mix)-PTP.mp3	<->	The Erm - Astral Projection
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Trance_Experience-1996-gEm/09_psychonauts_-_shadows_of_the_moon-gem.mp3	<->	Psychonauts - Shadows of the Moon
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Trancentral_Four_-_A_Trip_to_Goa-(Tsuyoshi_Suzuki)-(2xCD)-1996-Angel/103-SYB_Unity_Nettwerk_-_Cosmo_Shiva-Angel.mp3	<->	Syb Unity Nettwerk - Morphogenesis
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Trancentral_Four_-_A_Trip_to_Goa-(Tsuyoshi_Suzuki)-(2xCD)-1996-Angel/107-Etnica_-_Starship_101-Angel.mp3	<->	ETNICA - Starship 101
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Trancentral_Four_-_A_Trip_to_Goa-(Tsuyoshi_Suzuki)-(2xCD)-1996-Angel/204-Miranda_-_Timeless_Worlds_of_Space-Angel.mp3	<->	Miranda - Timeless Worlds of Space
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Trancentral_Four_-_A_Trip_to_Goa-(Tsuyoshi_Suzuki)-(2xCD)-1996-Angel/208-Prana_-_Primal_Orbit_tribal_Trance_Mix-Angel.mp3	<->	Prana - Primal Orbit (Tribal trance mix)
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/VA_-_Transient_4-1996-gEm/03_planet_b.e.n_-_question_mark-gem.mp3	<->	Planet B.E.N. - Screwdriver
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Va_-_boom_shanka_-_triggers_tribal_trip(1996)-egs/07-edi_trance_-_trip_to_africa-egs.mp3	<->	Edi Mis - Trip To Africa
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/X_dream_-_the_frog-vinyl-(1996)-eGs/201-x_dream_-_the_frog_(morphem_remix)-egs.mp3	<->	X - Dream - The Frog
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/Zodiac_Youth_-_Mr_Redeemer-EP-1996-gEm/02-zodiac_youth_-_fast_foward_the_future_hallucinogen_remix-gem.mp3	<->	Zodiac Youth - Fast Forward the Future (Hallucinogen rmx)
+0.71	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/crop_circles_-_full_mental_jackpot_ep_aura001-ep-1996-gem/01-crop_circles_-_full_mental_jackpot-gem.mp3	<->	Crop Circles - Full Mental Jackpot (Pleiadians remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1996/crop_circles_-_full_mental_jackpot_ep_aura001-ep-1996-gem/02-crop_circles_-_different_species-gem.mp3	<->	Crop Circles - Different Species
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Battle_of_The_Future_Buddhas_-_Domestic_Bliss-EP-1997-gEm/01-battle_of_the_future_buddhas_-_domestic_bliss-gem.mp3	<->	Battle of the Future Buddhas - Tigerhill
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Battle_of_The_Future_Buddhas_-_Domestic_Bliss-EP-1997-gEm/02-battle_of_the_future_buddhas_-_brainscar-gem.mp3	<->	Battle of the Future Buddhas - Tigerhill
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Battle_of_The_Future_Buddhas_-_Domestic_Bliss-EP-1997-gEm/03-battle_of_the_future_buddhas_-_advancing_aardvark-gem.mp3	<->	Battle of the Future Buddhas - Tigerhill
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Bypass_Unit_-_Green_Dreams-(HQ)-(CLPCD9903-2)-1997-ZAiK_iNT/02-bypass_unit_-_green_dreams.mp3	<->	Bypass Unit - Floating Dreams
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/California_Sunshine_-_Imperia-1997-gEm/04-California_Sunshine_-_the_only_one-gem.mp3	<->	California Sunshine - The Only One
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Choci_and_Ant_-_Blue_Beard_Black_Beard-(CC_033)-Ltd.Ed-VLS-1997-AuM/aa-choci_and_ant_-_black_beard-aum.mp3	<->	Choci & Ant - Blue Beard
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Crop_Circles_-_Antonomasia_(Lotus_Omega_Mix)-(Unreleased)-1997-fLp/01-crop_circles_-_antonomasia_(lotus_omega_mix)-fLp.mp3	<->	Crop Circles - Antonomasia
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Dimension_5_-_Deep_Space_5D_Temple_of_Chaos-(INTA_06)-VLS-1997-AuM/a-dimension_5_-_deep_space_5d-aum.mp3	<->	Dimension 5 - Deep Space 5D
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Dimension_5_-_Deep_Space_5D_Temple_of_Chaos-(INTA_06)-VLS-1997-AuM/aa-dimension_5_-_temple_of_chaos-aum.mp3	<->	Dimension 5 - Temple of Chaos
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Dimension_5_-_Transdimensional-1997-gEm/02_dimension_5_-_purple_om-gem.mp3	<->	Dimension 5 - Purple Om
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Eat_Static_-_Hybrid_Remixes_(BARK024TX)-EP-1997-TR/A1-Eat_Static_-_Hybrid_(Remix)-TR.mp3	<->	Eat Static - Hybrid (Eat Static Remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Eat_Static_-_Hybrid_Remixes_(BARK024TX)-EP-1997-TR/B1-Eat_Static_-_Hybrid_(Dave_Angel_Remix)-TR.mp3	<->	Eat Static - Hybrid (Eat Static Remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Eat_Static_-_Hybrid_Remixes_(BARK024TX)-EP-1997-TR/B2-Eat_Static_-_Hybrid_(Yum_Yum_Remix)-TR.mp3	<->	Eat Static - Hybrid (Eat Static Remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Juno_Reactor_-_God_Is_God-CDM-1997-gEm/04_juno_reactor_-_god_is_god_(cj_bolland_mix)-gem.mp3	<->	Juno Reactor - God Is God
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Koxbox_-_life_is-vinyl-(1997)-eGs/101-koxbox_-_life_is_-_life_is_a_gas_(x-dream_remix)-egs.mp3	<->	Koxbox - Life is
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Koxbox_-_life_is-vinyl-(1997)-eGs/201-koxbox_-_life_is_(master_mix)-egs.mp3	<->	Koxbox - Life is
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Koxbox_-_too_pure-vinyl-(1997)-eGs/201-koxbox_-_too_pure-egs.mp3	<->	Koxbox - Too Pure
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Orichalcum_And_The_Deviant_-_Orichalcum_And_The_Deviant-(TIPCD11)-1997-NCR/07-orichalcum_and_the_deviant_-_alien_homes-ncr.mp3	<->	Orichalcum - Alien Homes
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Process_-_Internal_Horizon_EP-1997-gEm/02-process-internal_horizon-gem.mp3	<->	Process - Internal Horizon
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Process_and_Tristan_-_KV_23-(AFR015CD)-CDS-1997-NCR/02-process_and_tristan_-_random_factor-ncr.mp3	<->	Process & Tristan - Random Factor
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Psychaos_-_Future_Rocks_E.P.-(AFR_019)-VLS-1997-AuM/a-psychaos_-_future_rocks-aum.mp3	<->	Psychaos - Psychaos
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Saafi_Brothers_-_Internal_Code_Error-EP-1997-gEm/01-saafi_brothers_-_internal_code_error_930-gem.mp3	<->	Saafi Brothers - Internal Code Error 930 (PsyTechProject Remix)
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Saafi_Brothers_-_Internal_Code_Error-EP-1997-gEm/02-saafi_brothers_-_internal_code_error_x-dream_remix-gem.mp3	<->	X - Dream - Radiohead (remix)
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Space_Tribe_-_The_Ultraviolet_Catastrophe-1997-PTP/02-Space_Tribe_-_Live_What_U_Love-PTP.mp3	<->	Space Tribe - Live What U Love (Original Mix)
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Synchro_-_Kitchen_Sync-(TIP024)-VLS-1997-NCR/01-synchro_-_kitchen_sync-ncr.mp3	<->	Synchro - Kitchen Sync (Edit)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Synchro_-_Kitchen_Sync-(TIP024)-VLS-1997-NCR/02-synchro_-_power_on-ncr.mp3	<->	Synchro - Power On
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/The_Infinity_Project_-_Overwind-(TIP019)-VLS-1997-NCR/01-the_infinity_project_-_overwind-ncr.mp3	<->	The Infinity Project - Overwind
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/The_Infinity_Project_-_Overwind-(TIP019)-VLS-1997-NCR/02-the_infinity_project_-_incadescence-ncr.mp3	<->	The Infinity Project - Overwind
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/The_Muses_Rapt_-_Spiritual_Healing_EP-1997-gEm/01-the_muses_rapt-spiritual_healing-original-gem.mp3	<->	The Muses Rapt - Spiritual Healing
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/The_Muses_Rapt_-_Spiritual_Healing_EP-1997-gEm/02-the_muses_rapt-spiritual_healing-remix-gem.mp3	<->	The Muses Rapt - Spiritual Healing
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/V.A_-_OTherWorld_Dance,Trance.&.Magic_Plants-[1997]-iNSys/05-Outer_Active_-_Radiant_Knowledge-iNSys.mp3	<->	Outer Active - Radiant Knowledge
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA-Dj_Heyoka-Cosmic_Trance_two-1997-gEm/06-nervasystem_-_terra_form-gem.mp3	<->	Nervasystem - Terra Form
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA-Dj_Heyoka-Cosmic_Trance_two-1997-gEm/07-psyko_disko_-_get_away-gem.mp3	<->	Psyko Disko - Get Away
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA-Dj_Heyoka-Cosmic_Trance_two-1997-gEm/08-x-dream_-_panic_in_paradise-gem.mp3	<->	X - Dream - Panic In Paradise
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA-Dj_Heyoka-Cosmic_Trance_two-1997-gEm/09-guarana_cupana_-_red_haum-gem.mp3	<->	Guarana Cupana - Red Aum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA-Dj_Heyoka-Cosmic_Trance_two-1997-gEm/13-total_eclipse_-_teknophobia-gem.mp3	<->	Total Eclipse - Teknophobia
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA-Global_Psychedelic_Trance_Vol_3-2cd-1997-gEm/105-space_tribe_-_cicadas_on_dmt-gem.mp3	<->	DMT - DMT
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_3d-Tip_records-1997-ZAiK_iNT/01-the_infinity_project_-_mindboggler.mp3	<->	The Infinity Project - Overwind
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_3d-Tip_records-1997-ZAiK_iNT/03-psychopod_-_friagram.mp3	<->	Psychopod - Friagram
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Cybertrance_5-1997-fLp/09-darshan_-_navigator-fLp.mp3	<->	Darshan - Navigator
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Deck_Wizards_5_Jean_Borelli_Planet_Maya-(Retail)-1997-Byble/07-Blue_Planet_Corporation_-_Cyclothymic-Byble.mp3	<->	Blue Planet Corporation - Cyclothymic
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Deck_Wizards_5_Jean_Borelli_Planet_Maya-(Retail)-1997-Byble/09-Synchro_-_Kitchen_Sync-Byble.mp3	<->	Synchro - Kitchen Sync (Edit)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Israels_Psychedelic_Trance_2-1997-OiG/01-Oforia_-_Timelessness-OiG.mp3	<->	Oforia - Timelessness
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Limitless-1997-MS/02-Virtuart-Time_Cruncher.mp3	<->	Virtuart - Time Cruncher
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Made_On_Earth-2CD-1997-MS/103-planet_b.e.n._-_ant_invasion-ms.mp3	<->	Planet B.E.N. - Ant Invasion
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Made_On_Earth-2CD-1997-MS/206-total_eclipse_-_untitled-ms.mp3	<->	Total Eclipse - Total Eclipse
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Mushroom_Trance_Vol.1-2CD-1997-fLp_iNT/209-planet_b.e.n_-_songline-fLp.mp3	<->	Planet B.E.N. - Screwdriver
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Psychedelic_Beer-1997-mLp/05-b.e.t.h._-_blighty-mLp.mp3	<->	B.E.T.H. - Blighty
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Pulse_Vol.4_-_The_4th_Dimension-2CD-1997-PTP/105-Evolution_-_Warriors_of_Light-PTP.mp3	<->	Evolution - Warriors of Light
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Pulse_Vol.4_-_The_4th_Dimension-2CD-1997-PTP/106-Blue_Planet_Corporation_-_Intrigue-PTP.mp3	<->	Blue Planet Corporation - Micromega
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Pulse_Vol.4_-_The_4th_Dimension-2CD-1997-PTP/109-N.D.M.A._-_The_Answer_Gift-PTP.mp3	<->	Yahel - D.N.A.
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Pulse_Vol_05_From_Here_To_Enlightment-(Jubilee_Edition)-3CD-1997-iNaL/105-shaolin_wooden_men_-_remember_the_slime-inal.mp3	<->	Shaolin Wooden Men - Remember the Slime
+0.71	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Pulse_Vol_05_From_Here_To_Enlightment-(Jubilee_Edition)-3CD-1997-iNaL/308-crop_circles_-_full_mental_jackpot-inal.mp3	<->	Crop Circles - Full Mental Jackpot (Pleiadians remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Pulse_Vol_05_From_Here_To_Enlightment-(Jubilee_Edition)-3CD-1997-iNaL/309-hallucinogen_-_jiggle_of_the_sphinx-inal.mp3	<->	Hallucinogen - Jiggle of the Sphinx
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Signs_Of_Life-1997-MS/02-Juno_Reactor_-_Magnetic_(Robert_Leiner_Dub_Remix)-MS.mp3	<->	Juno Reactor - Magnetic
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Spiritual_Trance_Mixed_By_Goa_Gil-1997-gEm/05_infected_mushroom_-_psycho-gem.mp3	<->	Infected Mushroom - Psycho
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Tantrance_Vol._5-2CD-1997-EMP/103_psychaos_-_dense_dawn-emp.mp3	<->	Psychaos - Psychaos
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Tantrance_Vol._5-2CD-1997-EMP/203_planet_b.e.n._-_daily_delay-emp.mp3	<->	Planet B.E.N. - Screwdriver
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Tathata_II-1997-gEm/09-sun_project_-_frisco_machine-gem.mp3	<->	Sun Project - Frisco Machines
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Technobotanic_Tryptamines-(HQ)-(NRCD23012)-1997-ZAiK_iNT/05-psyko_disko_-_overdose-zaik_int.mp3	<->	Psyko Disko - Overdose
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Eternal_Frequency-(PTMLP135)-3LP-1997-AuM/b1-manmademan_-_kraton_3-aum.mp3	<->	Manmademan - Kraton 3
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Eternal_Frequency-(PTMLP135)-3LP-1997-AuM/c2-dimension_5_-_the_zarkon_principle-aum.mp3	<->	Dimension 5 - The Zarkon Principle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Eternal_Frequency-(PTMLP135)-3LP-1997-AuM/e1-lunar_asylum_-_moondog-aum.mp3	<->	Lunar Asylum - Moondog
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Eternal_Frequency-(PTMLP135)-3LP-1997-AuM/e2-shakta_-_solar_nomads-aum.mp3	<->	Shakta - Solar Nomads
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Eternal_Frequency-(PTMLP135)-3LP-1997-AuM/f1-moonweed_-_journey_inside-aum.mp3	<->	Moonweed - Journey Inside
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Future_Sound_of_Ambient_III-(1997)-OiG/01-Cosmosis_Afterglow-OiG.mp3	<->	Cosmosis - Afterglow
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Future_Sound_of_Ambient_III-(1997)-OiG/02-X-Dream_Relaxed_Vortex-OiG.mp3	<->	X - Dream - Relaxed Vortex
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_The_Future_Sound_of_Ambient_III-(1997)-OiG/08-The_Infinity_Project_Alien_Patrol-OiG.mp3	<->	The Infinity Project - Alien Patrol
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/302-total_eclipse-aboslute_zero-gem.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/304-deviant_electronics-viral_spiral-gem.mp3	<->	Deviant Electronics - Viral Spiral
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/310-quirk-dimension_disco-gem.mp3	<->	Quirk - Dimension Disco
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/408-dimension_5-purple_om-gem.mp3	<->	Dimension 5 - Purple Om
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/410-typhoon-typhoon_prelude-gem.mp3	<->	Typhoon - Typhoon Prelude
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/506-talking_souls-karma_209-gem.mp3	<->	Talking Souls - Karma 209
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/602-lunar_asylum-water_margin-gem.mp3	<->	Lunar Asylum - Water Margin
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/603-kaaya-braindance-gem.mp3	<->	Kaaya - Braindance
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/606-x_dream-the_second_room-gem.mp3	<->	X - Dream - The 2nd Room
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Boxed-6CD-1997-gEm/608-ux-alien_earth_activity-gem.mp3	<->	UX - Alien Earth Activity
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/VA_-_Trancentral_Vol_7-2CD-1997-gEm/101-synchro_-_power_on-gem.mp3	<->	Synchro - Power On
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/Zodiacyouth_-_Devils_Circus-1997-PTP/08-zodiac_youth_-_fast_forward_the_future_(voodo-ptp.mp3	<->	Zodiac Youth - Fast Forward the Future (Hallucinogen rmx)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1997/ubar_tmar_-_fusion-1997-ms/09-ubar_tmar_-_the_prophecy-ms.mp3	<->	Ubar Tmar - Prophecy
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Beast_-_spawn_trouble_ep-vinyl-(1998)-eGs/101-beast_-_spawn-egs.mp3	<->	Beast - Spawn
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Celtic_Cross_-_Hicksville-1998-Psytopia/01-Celtic_Cross_-_Hicksville-Psytopia.mp3	<->	Celtic Cross - Hicksville
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Cosmosis_-_Synergy-(HQ)-(TRANR614CD)-1998-ZAiK_iNT/08-cosmosis_-_the_big_bang_boogie.mp3	<->	Cosmosis - The Big Bang Boogie
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Eat_Static_-_Contact-(EP)-1998-fLp_iNT/01-eat_static_-_contact_(original_mix)-fLp.mp3	<->	Eat Static - Contact
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Eat_Static_-_Contact_EP-1998-gEm/01-eat_static-contact-gem.mp3	<->	Eat Static - Contact
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Eat_Static_-_Contact_EP-1998-gEm/02-eat_static-contact_remix-gem.mp3	<->	Eat Static - Contact
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Eat_Static_-_Contact_Remixes-(EP)-1998-fLp_iNT/01-eat_static_-_01_-_contact_(de_niro_remix)-fLp.mp3	<->	Eat Static - Contact
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Freak_Disciple_-_Freedom_Engine_EP-1998-gEm/02-freak_disciple-freedom_engine-gem.mp3	<->	Freak Disciple - Freedom Engine
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Freak_disciple_-_freedom_engine_ep-vinyl-(1998)-eGs/201-freak_disciple_-_freedom_engine-egs.mp3	<->	Freak Disciple - Freedom Engine
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/01-growling_mad_scientists_-_surreal_killer_doppelgaenger_mix-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/02-growling_mad_scientists_-_the_caterpillar-mycel.mp3	<->	Growling Mad Scientists - The Crow
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/03-growling_mad_scientists_-_the_growly_family-mycel.mp3	<->	Growling Mad Scientists - The Crow
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/04-growling_mad_scientists_-_tentacles_of_a_jelly_fish-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/05-growling_mad_scientists_-_mouth_of_madness-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/06-growling_mad_scientists_-_addiction-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/07-growling_mad_scientists_-_slow_motion-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/08-growling_mad_scientists_-_gwai-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/09-growling_mad_scientists_-_dirty_harry-mycel.mp3	<->	Growling Mad Scientists - Jaws
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/GMS_-_The_Growly_Family-1998-MYCEL/10-growling_mad_scientists_-_yashu-mycel.mp3	<->	Growling Mad Scientists - Jaws
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Green_Nuns_Of_The_Revolution_-_Green_Nunions-EP-1998-gEm/01-green_nuns_of_the_revolution_-_ring_of_fire_eat_static_remix-gem.mp3	<->	Green Nuns of the Revolution - Fire
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Green_Nuns_Of_The_Revolution_-_Green_Nunions-EP-1998-gEm/03-green_nuns_of_the_revolution_-_rock_bitch_radio_edit-gem.mp3	<->	Green Nuns of the Revolution - Rock Bitch
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Jaia_-_Time_Machine_EP-1998-gEm/04-Jaia-Time_Machine-gem.mp3	<->	Jaia - Time Machine
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Killing_Joke_-_wardance(the remixes)-1998-dtp/05-killing_joke_-_pandemonium(man_with_no_name_rmx)-dtp.mp3	<->	Man With No Name - Treacle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Killing_Joke_-_wardance(the remixes)-1998-dtp/07-killing_joke_-_black_moon(california_sunshine_rmx)-dtp.mp3	<->	California Sunshine - California Sunshine
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Killing_Joke_-_wardance(the remixes)-1998-dtp/08-killing_joke_-_intellect(johan_rmx)-dtp.mp3	<->	Killing Joke - Intellect
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Laughing_Buddah_-_Astral_Traveller-(TRA043)-Vinyl-1998-ZAiK/01-laughing_buddah_-_astral_traveller.mp3	<->	Laughing Buddha - Astral Traveller
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Man_With_No_Name_-_Earth_Moving_the_Sun-1998-PTP/01-Man_with_No_Name_-_Earth_Moving_the_Sun-PTP.mp3	<->	Man With No Name - The Breech
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Man_With_No_Name_-_The_First_Day-CDS-1998-MS/01-man_with_no_name-the_first_day_(radio_edit)-ms.mp3	<->	Man With No Name - The Breech
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Man_With_No_Name_-_The_First_Day-CDS-1998-MS/02-man_with_no_name-the_first_day_(horizon)-ms.mp3	<->	Man With No Name - Horizon
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Man_With_No_Name_-_Vavoom-CDS2-1998-MS/03-man_with_no_name-vavoom_(de_niro_corleone_remix)-ms.mp3	<->	Man With No Name - Vavoom!
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Nervasystem_And_Aether_-_Seven_Serpents_EP-1998-gEm/02-nervasystem_and_aether-the_seven_serpents-gem.mp3	<->	Nervasystem, aether - The Seven Serpents
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Psychaos_-_Investigating_Eternity-EP-1998-gEm/01-psychaos_-_investigating_eternity-gem.mp3	<->	Psychaos - Psychaos
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Psychaos_-_Investigating_Eternity-EP-1998-gEm/02-psychaos_-_acidica-gem.mp3	<->	Psychaos - Acidica
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Slinky_Wizard_-_Money_Comes_Cheap_(AFR029)-Vinyl-1998-JA_INT/A1-Slinky_Wizard_-_Sodom_Like_Theres_No_Gomorrah-ja.mp3	<->	Slinky Wizard - Slinky Wizard
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/02-The_Muses_Rapt_-_The_Ancient_Sounds_Of_The_God-GRS.mp3	<->	The Muses Rapt - The Goddess
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/03-The_Muses_Rapt_-_The_Angel_And_The_Snake-GRS.mp3	<->	The Muses Rapt - The Goddess
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/04-The_Muses_Rapt_-_Enchanted_Forest-GRS.mp3	<->	The Muses Rapt - The Goddess
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/05-The_Muses_Rapt_-_The_Return_Of_The_Travellers-GRS.mp3	<->	The Muses Rapt - The Goddess
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/06-The_Muses_Rapt_-_And_The_Sensitives_Will_Be_Kings-GRS.mp3	<->	The Muses Rapt - The Goddess
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/07-The_Muses_Rapt_-_The_Warriors_Of_Temperance-GRS.mp3	<->	The Muses Rapt - The Goddess
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/The_Muses_Rapt_-_Spiritual_Healing-(320)-1998-GRS/08-The_Muses_Rapt_-_Corazon_De_Fuego-GRS.mp3	<->	The Muses Rapt - The Goddess
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/Tromesa_Vs._Krisb_-_Stereopian-(PSI014)-Vinyl-1998-ZAiK/01-tromesa_vs._krisb_-_stereopian.mp3	<->	Tromesa, Krisb - Stereopian
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_A_Taste_Of_Dragonfly_Volume_II-(1998)-aAF/10-the_muses_rapt-spiritual_healing-aaf.mp3	<->	The Muses Rapt - Spiritual Healing
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Alien_Software_For_Alien_Hardware-1998-gEm/03-total_eclipse_-_le_lotus_bleu-gem.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Alien_Software_For_Alien_Hardware-1998-gEm/08-total_eclipse_-_nautilus-gem.mp3	<->	Total Eclipse - Total Eclipse
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Beyond_Colour_Compilation-1998-Noos/02_E-Rection_-_Out_Here_We_Are_Stoned_(X-Dream_Remix)-Noos.mp3	<->	X - Dream - Out Here Were Stoned
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Beyond_Colour_Compilation-1998-Noos/06_Psychopod_-_Friagram_(G.M.S._Refried_Gram_Mix)-Noos.mp3	<->	Psychopod - Friagram
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Destination_Goa_the_6th_Chapter_2CD-1998-PHS/103-Psychopod_-_Friagram_(Growling_Mad_Scientist_Remix)-PHS.mp3	<->	Psychopod - Friagram
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Destination_Goa_the_6th_Chapter_2CD-1998-PHS/203-Somaton_-_Fearful_Symmetry-PHS.mp3	<->	Somaton - Fearful Symmetry
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Destination_Goa_the_6th_Chapter_2CD-1998-PHS/206-Har-El_-_New_Life-PHS.mp3	<->	Har - el - New Life
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Distance_To_Goa_Vol_7-1998-gEm/08-pigs_in_space_-_invisible_contact-gem.mp3	<->	Pigs in Space - Solar
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Global_Psychedelic_Trance_Vol.4-2CD-1998-2CB/102-s.u.n._project_-_dance_of_the_witches_(fire-mix)-2cb.mp3	<->	S.U.N. Project - Dance of the Witches
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Goa-Head_Vol_5-1998-MS/0101-The_Delta_-_As_A_Child_I_Could_Walk_On_The_Ceiling-MS.mp3	<->	Delta - As a Child
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Goa-Head_Vol_5-1998-MS/0105-Conspiracy_Theory_-_Project_Oblivion-MS.mp3	<->	Conspiracy Theory - Project Oblivion
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Goa_Gil_-_Ceiba_-_Kode_IV_at_Burning_Man-2CD-1998-est/101_The_Nommos_-_Amma-est.mp3	<->	The Nommos - Amma
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Goa_Gil_-_Ceiba_-_Kode_IV_at_Burning_Man-2CD-1998-est/104_Multiplex_-_Twisted_Tale-est.mp3	<->	Multiplex - Twisted Tale
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Goa_Gil_-_Ceiba_-_Kode_IV_at_Burning_Man-2CD-1998-est/108_Oforia_-_Timelessness-est.mp3	<->	Oforia - Timelessness
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Israels_Psychedelic_Trance_Vol.3-(TITCD017)-1998-ZAiK_iNT/08-har_el_prussky_-_running_horses_(morning_mix).mp3	<->	Har - el - Running Horses (Morning Mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Journeys_into_Trance_-_Classical_Soundscapes-2CD-1998-gEm/104_encens_-_venus_zen-gem.mp3	<->	Encens - Venus Zen
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Journeys_into_Trance_-_Classical_Soundscapes-2CD-1998-gEm/108_sound_pollution_-_double_click-gem.mp3	<->	Sound Pollution - Double Click
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Journeys_into_Trance_-_Classical_Soundscapes-2CD-1998-gEm/209_the_pollinator_-_clone_3-gem.mp3	<->	The Pollinator - Clone III
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Progressive_Trance_(UK)-2CD-(Retail)-1998-Byble/109-Psyko_Disko_-_Mon_Ami-Byble.mp3	<->	Psyko Disko - Mon Ami
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Progressive_Trance_(UK)-2CD-(Retail)-1998-Byble/201-Syncro_-_Ace_of_Space-Byble.mp3	<->	Synchro - Ace of Space
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Pulse_Vol.6-2CD-1998-PTP/102-Saafi_Brothers_-_Internal_Code_Error_X-Dream_Remix-PTP.mp3	<->	X - Dream - Radiohead (remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Pulse_Vol.6-2CD-1998-PTP/201-Slinky_Wizard_-_People_Like_Us_Polenski_Mix-PTP.mp3	<->	Slinky Wizard - Slinky Wizard
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Pulse_Vol.6-2CD-1998-PTP/202-Prana_-_Alien_Pets_Free_Tibet_Mix-PTP.mp3	<->	Prana - Alien Pets
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Trance-Psychedelic_Flashbacks_1-4CD-1998-gEm/401-conspiracy_theory_-_project_oblivion-gem.mp3	<->	Conspiracy Theory - Project Oblivion
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Travelling_Vol_5-2CD-1998-gEm/209-battle_of_the_future_buddhas_-_domestic_bliss-gem.mp3	<->	Battle of the Future Buddhas - Tigerhill
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Trip_Through_Sound_2-(HQ)-(BR069CD)-1998-ZAiK_iNT/08-saafi_brothers_-_internal_code_error_(x-dream_remix).mp3	<->	X - Dream - Radiohead (remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Trip_Through_Sound_2-(HQ)-(BR069CD)-1998-ZAiK_iNT/09-total_eclipse_-_direct_motion.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/VA_-_Unreleased_gEms_vol_1-DAT-1998-gEm/07_spacetribe_-_citados_on_dmt-gem.mp3	<->	DMT - DMT
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1998/X-Dream_-_Radiohead-CDS-1998-gEm/02-x-dream_-_radiohead_der_dritte_raum_remix-gem.mp3	<->	X - Dream - Radiohead (remix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/BIOT_-_Electric_Skies-EP-1999-gEm/02-biot_-_she-va_floor_mix-gem.mp3	<->	Biot - She - Va
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Chi-A.D._-_Anno_Domini-1999-PTP/03-Chi-A.D._-_Pathfinder-PTP.mp3	<->	Chi - A.D. - Animatrix
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Chi-A.D._-_Anno_Domini-1999-PTP/07-Chi-A.D._-_Redivider-PTP.mp3	<->	Chi - A.D. - Animatrix
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Chi_A_D_-_Anno_Domini-1999-OiG/02-Chi_A_D_-_The_Flame_of_Eternal_Lifei-OiG.mp3	<->	Chi - A.D. - The Flame
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Chi_A_D_-_Anno_Domini-1999-OiG/04-Chi_A_D_-_Moonart-OiG.mp3	<->	Chi - A.D. - Animatrix
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Chi_A_D_-_Anno_Domini-1999-OiG/06-Chi_A_D_-_Myopic_Utopia-OiG.mp3	<->	Chi - A.D. - Animatrix
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Cosmosis_vs_Shakta_-_Visitors__vls_1999-eMi/aa._Cosmosis_vs_Shakta_-_Visitors-eMi.mp3	<->	Cosmosis + Shakta - Visitors
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Creative_Alienation_-_Psyborg-EP-1999-gEm/01-creative_alienation_-_psyborg_spiritual_spice-gem.mp3	<->	Creative Alienation - Psyborg Spiritual Spice
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Cydonia_-_Lightning_Rods_EP-1999-eMi/02_cydonia_-_lightning_rods-emi.mp3	<->	Cydonia - Lightning Rods
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Eat_Static_-_DecaDance-1999-fLp_iNT/02-eat_static_-_elephant_man-fLp_iNT.mp3	<->	Eat Static - Monkey Man
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Eat_Static_-_DecaDance-1999-fLp_iNT/08-eat_static_-_lost_in_time-fLp_iNT.mp3	<->	Eat Static - Frozen in Time
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Goa_Gil_-_Forest_Of_Saints(INDIA_IMPORT)-1999-gEm/04_goa_gil_-_bamboo_forest_-_sadhu-gem.mp3	<->	Bamboo Forest - Sadhu
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Goa_Gil_-_Forest_Of_Saints(INDIA_IMPORT)-1999-gEm/05_goa_gil_-_infected_mushroom_-_psycho-gem.mp3	<->	Infected Mushroom - Psycho
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Goa_Gil_-_Forest_Of_Saints(INDIA_IMPORT)-1999-gEm/08_goa_gil_-_manmademan_-_radar-gem.mp3	<->	Manmademan - Radar
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Guy_Sebbag_-_Moments-(1999)-OiG/01_Am_I_2_Crazy_For_You_(Pt_1)-OiG.mp3	<->	Shpongle - I Am You
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Guy_Sebbag_-_Moments-(1999)-OiG/05_Am_I_2_Crazy_For_You_(Pt_2)-OiG.mp3	<->	Shpongle - I Am You
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Hux-Flux_-_Cryptic_Crunch-1999-eMi/01_Hux-Flux_-_Calculus-eMi.mp3	<->	Hux Flux - Calculus
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Juno_Reactor_-_Pistolero-CDM-1999-gEm/02-juno_reactor_-_pistolero_headrillaz_sandinista_remix-gem.mp3	<->	Juno Reactor - Pistolero
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/01-kailum_-_no_surpise-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/02-kailum_-_dig_(remix)-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/03-kailum_-_higher_places-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/04-kailum_-_digital_anarchy-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/05-kailum_-_intelect_ride-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/06-kailum_-_dont_try___-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/07-kailum_-_fight_or_flight-g-psy.mp3	<->	Kailum - Kailum
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Kailum_-_Confusion-(330111-2)-1999-G-PSY/08-kailum_-_green_and_yellow-g-psy.mp3	<->	Kailum - Kailum
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Man_With_No_Name_-_Collected_Remixes-2CD-1999-MS/203_Section_X_-_Atlantis_(Man_With_No_Name_Remix)-ms.mp3	<->	Man With No Name - Treacle
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Man_With_No_Name_-_Collected_Remixes-2CD-1999-MS/207_Killing_Joke_-_Pandemonium_(Man_With_No_Name_Remix)-ms.mp3	<->	Man With No Name - Treacle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Man_With_No_Name_-_Songs_From_Compilations-1999-MS/Man_With_No_Name_-_Equatoria-ms.mp3	<->	Man With No Name - Equatoria
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Mars_Needs_Women-Vinyl-1999-PSYCHEDELiC/01-miranda_-_mars_needs_women-(antiloop_radio_mix)-psychedelic.mp3	<->	Doof - Mars Needs Women
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Mars_Needs_Women-Vinyl-1999-PSYCHEDELiC/02-miranda_-_mars_needs_women-(antiloop_club_mix)-psychedelic.mp3	<->	Doof - Mars Needs Women
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Mars_Needs_Women-Vinyl-1999-PSYCHEDELiC/03-miranda_-_mars_needs_women-(savastano_radio_mix)-psychedelic.mp3	<->	Doof - Mars Needs Women
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Mars_Needs_Women-Vinyl-1999-PSYCHEDELiC/04-miranda_-_mars_needs_women-(savastano_mix)-psychedelic.mp3	<->	Doof - Mars Needs Women
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Mars_Needs_Women-Vinyl-1999-PSYCHEDELiC/05-miranda_-_mars_needs_women-(original_mix)-psychedelic.mp3	<->	Doof - Mars Needs Women
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Northern_Lights-1999-ptp/03-Miranda_-_Gnocchi_(Remix)-PTP.mp3	<->	Miranda - Gnocchi (remix)
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Miranda_-_Northern_Lights-1999-ptp/08-Miranda_-_Mars_Needs_Women_(Antiloop_Rmx)-PTP.mp3	<->	Doof - Mars Needs Women
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/01._o.o.o.d_-_heliopause-emi.mp3	<->	O.O.O.D. - Heliopause
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/02._o.o.o.d_-_ciderspace-emi.mp3	<->	O.O.O.D. - Ciderspace
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/03._o.o.o.d_-_find_your_mind-emi.mp3	<->	O.O.O.D. - Find Your Mind
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/04._o.o.o.d_-_spangled-emi.mp3	<->	O.O.O.D. - Spangled
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/05._o.o.o.d_-_sandoz-emi.mp3	<->	O.O.O.D. - Sandoz
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/06._o.o.o.d_-_the_unwinding_mind-emi.mp3	<->	O.O.O.D. - The Unwinding Mind
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/OOOD_-_Breathing_Space__cd_1999-(eMission)/07._o.o.o.d_-_jot_bodom-emi.mp3	<->	O.O.O.D. - Jot Bodom
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Psychaos_-_Cause_and_Effect-1999-eMi/01_psychaos_-_electronic_uncertainty-emi.mp3	<->	Psychaos - Psychaos
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/S.U.N._Project_-_Zwork-1999-PTP/01-S.U.N._Project_-_Zwork-PTP.mp3	<->	S.U.N. Project - Tribolus
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/S.U.N._Project_-_Zwork-1999-PTP/05-S.U.N._Project_-_Copeland-PTP.mp3	<->	S.U.N. Project - Tribolus
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/S.U.N._Project_-_Zwork-1999-PTP/06-S.U.N._Project_-_Casio-Paya-PTP.mp3	<->	S.U.N. Project - Tribolus
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/S.U.N._Project_-_Zwork-1999-PTP/07-S.U.N._Project_-_Alienated-PTP.mp3	<->	S.U.N. Project - Tribolus
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/S.U.N._Project_-_Zwork-1999-PTP/08-S.U.N._Project_-_Planet_Earth-PTP.mp3	<->	S.U.N. Project - Tribolus
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/S.U.N._Project_-_Zwork-1999-PTP/09-S.U.N._Project_-_Deeper_And_Deeper-PTP.mp3	<->	S.U.N. Project - Tribolus
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/Solipse_-_The_Full_Solar_Eclipse_Festival_Compilation-MS/05_s.u.n._project_-_too_strong-ms.mp3	<->	S.U.N. Project - Tribolus
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/V.a._mushroom_trance_vol.3-ms/103_electric_universe_-_meteor-ms.mp3	<->	Electric Universe - Meteor
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA-Chakra_Green-1999-gEm/05-shakta_-_the_future_is_now-gem.mp3	<->	Shakta - The Future Is Now
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA-Psychedelic_Vibes_2-MS/04_transwave_-_land_of_freedom_(remix)-ms.mp3	<->	Transwave - Land of Freedom
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Acid_Drops_Vol_4-2CD-(Retail)-1999-Byble/212-Holy_Ghost_-_The_Jesus_Nut-Byble.mp3	<->	The Holy Ghost - The Phaser
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Ambient_Spirit_Water-1999-gEm/11_alien_mutation_vs_indigo_egg_-_sea_of_tranquility-gem.mp3	<->	InnerZone - Sea of Tranquility
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Chakra_Blue_-_A_Psychedelic_Trance_Compilation_Vol2-1999-NBD/08_chi-a.d._-_astral_warrior_remix_nbd.mp3	<->	Chi - A.D. - Astral Warrior
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Future_Sound_of_Goa_99-(1999)-wAx/(04)-bass_chakra_-_230.000_miles_(inspire_mix)-wax.mp3	<->	Bass Chakra - 230,000 Miles (Inspire mix)
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Future_Sound_of_Goa_99-(1999)-wAx/(05)-prana_-_boundless-wax.mp3	<->	Prana - Boundless
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Future_Sound_of_Goa_99-(1999)-wAx/(06)-astral_projection_-_time_began_with_the_universe-wax.mp3	<->	The Erm - Astral Projection
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Future_Sound_of_Goa_99-(1999)-wAx/(09)-quirk_-_robotised-wax.mp3	<->	Quirk - Robotised
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Goa-Head_Vol._8-2CD-1999-DMM_iNT/104-bumblig_loons_-_rumbling_toon-dmm.mp3	<->	Bumbling Loons - Rumbling Toon
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Goa-Head_Vol._8-2CD-1999-DMM_iNT/202-s.u.n._project_-_4-7_days-dmm.mp3	<->	S.U.N. Project - Tribolus
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Goa-Head_Vol._8-2CD-1999-DMM_iNT/203-chi-a.d._-_celestial-dmm.mp3	<->	Chi - A.D. - Animatrix
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Halluci-Nations-1999-kNAS/03-total_eclipse_-_are_you_abducted-knas.mp3	<->	Total Eclipse - Total Eclipse
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Psy_Factor_Vol_1-2CD-(320)-1999-ASS/109-Double_Dragon_-_Fluffy_Purple_Thing-ASS.mp3	<->	Double Dragon - Purple Fluffy Thing
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Psychedelic_Vibes_6-(TITCD021)-1999-ZAiK_iNT/07-miranda_-_mars_needs_women_(sevastano_mix).mp3	<->	Doof - Mars Needs Women
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Rainbow_Serpent_Festival_1999-1999-gEm/07-the_visitors_-_never_know-gem.mp3	<->	The Visitors - Never Know
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Rainbow_Serpent_Festival_1999-1999-gEm/08-chris_organic_-_the_shaman-gem.mp3	<->	Chris Organic - The Shaman
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Re_Evolution_(AFRCD015)-2CD-PROPER-1999-NCR/101-slinky_wizard_-_beautiful_people_(ajura_remix)-ncr.mp3	<->	Slinky Wizard - Slinky Wizard
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Re_Evolution_(AFRCD015)-2CD-PROPER-1999-NCR/103-freak_diciple_-_freedom_engine-ncr.mp3	<->	Freak Disciple - Freedom Engine
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Re_Evolution_(AFRCD015)-2CD-PROPER-1999-NCR/108-slinky_wizard_-_the_wizard_(koxbox_remix)-ncr.mp3	<->	Slinky Wizard - Slinky Wizard
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Re_Evolution_(AFRCD015)-2CD-PROPER-1999-NCR/203-blue_planet_corporation_-_micromega_(jarrod_and_gilbeys_corixa_dub)-ncr.mp3	<->	Blue Planet Corporation - Micromega
+0.75	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Re_Evolution_(AFRCD015)-2CD-PROPER-1999-NCR/204-blue_planet_corporation_-_cylothymic-ncr.mp3	<->	Blue Planet Corporation - Micromega
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Re_Evolution_(AFRCD015)-2CD-PROPER-1999-NCR/209-slinky_wizard_-_license_to_slink-ncr.mp3	<->	Slinky Wizard - Slinky Wizard
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Storm_Goa_Trance_99_Vol_2-(READ_NFO)-1999-NCR_iNT/02-slinky_wizard_-_slink_witch_(slink_remix)-ncr.mp3	<->	Slinky Wizard - Slinky Wizard
+0.86	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Storm_Goa_Trance_99_Vol_2-(READ_NFO)-1999-NCR_iNT/04-green_nuns_of_revolution_-_ring_of_fire_(eat_static_remix)-ncr.mp3	<->	Green Nuns of the Revolution - Ring of Fire
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Tantrance_8_-_A_Trip_To_Psychedelic_Trance-2CD-1999-PTP/102-Planet_B.E.N._and_Synchro_-_Vampire_State_Building_(Purple_Mix)-PTP.mp3	<->	Planet B.E.N. - Screwdriver
+0.83	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Tantrance_8_-_A_Trip_To_Psychedelic_Trance-2CD-1999-PTP/106-Man_Of_The_Last_3rd_and_DJ_Lando_-_Blow_Station-PTP.mp3	<->	Man Of The Last 3rd - The Tube
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_Tantrance_8_-_A_Trip_To_Psychedelic_Trance-2CD-1999-PTP/203-Morphem_-_Hypnotone-PTP.mp3	<->	Morphem - Hypnotone
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_The_Best_Of_Platipus_Mixed_By_Anthony_Pappa-1999-SPiRiT/104-Poltergeist_-_Vicious_Circles_(Union_Jack_Remix)-SPiRiT.mp3	<->	Poltergeist - Vicious Circles (Union Jack remix)
+0.8	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_The_Best_Of_Platipus_Mixed_By_Anthony_Pappa-1999-SPiRiT/108-Quietman_-_Sleeper_(Man_With_No_Name_Remix)-SPiRiT.mp3	<->	Man With No Name - Treacle
+1.0	/run/media/kim/Mantu/goa_archive_extracted/Goa.PsyTrance.Collection.1999/VA_-_The_Best_Of_Platipus_Mixed_By_Anthony_Pappa-1999-SPiRiT/208-Salamander_-_Tempest_(Union_Jack_Remix)-SPiRiT.mp3	<->	Salamander - Tempest (Union Jack remix)

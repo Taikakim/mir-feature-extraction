@@ -1,0 +1,32 @@
+{
+  "created": "2026-08-21T08:10:26",
+  "purpose": "Big-goa (goa_archive_extracted) file list filtered so its audio-quality distribution matches the old Goa_Separated corpus.",
+  "method": {
+    "quality_measure": "spectral cutoff (effective bandwidth), goa_archive_quality.py",
+    "duplicates": "goa_archive_curate.py roles; duplicate_dropped removed, master_variant KEPT (different masterings = real augmentation)",
+    "drop_overlap_with_old_goa": true,
+    "matched_on": "mean",
+    "threshold_hz": 20000
+  },
+  "counts": {
+    "curated_rows": 23231,
+    "after_dedup": 12169,
+    "final": 3147
+  },
+  "old_goa_target": {
+    "n": 3978,
+    "mean": 20684.900201106084,
+    "median": 21286.0,
+    "p10": 18613.5,
+    "p25": 20042.0
+  },
+  "big_goa_filtered": {
+    "n": 3147,
+    "mean": 20772.50365427391,
+    "median": 20710.0
+  },
+  "tier_shares_final": {
+    "A_near_lossless": 3147
+  },
+  "kim_feedback": null
+}

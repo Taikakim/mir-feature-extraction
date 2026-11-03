@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "kind": "workspace",
+ "name": "punch_cleanest",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "refs": {
+   "latch": "punch_cleanest",
+   "prompt": "punch_cleanest",
+   "sampler": "punch_cleanest",
+   "dora": "punch_cleanest"
+  }
+ }
+}

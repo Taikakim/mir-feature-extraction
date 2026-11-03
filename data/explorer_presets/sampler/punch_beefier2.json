@@ -1,0 +1,12 @@
+{
+ "schema": 1,
+ "kind": "sampler",
+ "name": "punch_beefier2",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "duration": 48,
+  "steps": 30,
+  "cfg": 9,
+  "apg": 1
+ }
+}

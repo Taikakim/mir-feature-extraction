@@ -1,0 +1,577 @@
+{
+ "000000": {
+  "t1": "psy-trance, progressive trance, 125 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000001": {
+  "t1": "psy-trance, progressive trance, 125 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000002": {
+  "t1": "psy-trance, progressive trance, energetic mood, 120 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000003": {
+  "t1": "psy-trance, progressive trance, energetic mood, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000004": {
+  "t1": "psy-trance, progressive trance, energetic mood, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000005": {
+  "t1": "ambient, experimental, dark soundscape mood, 107 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000006": {
+  "t1": "ambient, experimental, dark soundscape mood, 107 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000007": {
+  "t1": "ambient, downtempo, meditative dream mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000008": {
+  "t1": "ambient, downtempo, meditative dream mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000009": {
+  "t1": "ambient, berlin-school, meditative dream mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000010": {
+  "t1": "ambient, berlin-school, meditative dream mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000011": {
+  "t1": "ambient, experimental, dark soundscape mood, 80 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000012": {
+  "t1": "ambient, experimental, dark soundscape mood, 80 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000013": {
+  "t1": "ambient, goa trance, space meditative mood, 161 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000014": {
+  "t1": "ambient, goa trance, space meditative mood, 161 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000015": {
+  "t1": "ambient, goa trance, space melodic mood, 161 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000016": {
+  "t1": "ambient, goa trance, space melodic mood, 161 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000017": {
+  "t1": "ambient, berlin-school, space melodic mood, 161 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000018": {
+  "t1": "ambient, berlin-school, space melodic mood, 161 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000019": {
+  "t1": "ambient, downtempo, dark soundscape mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000020": {
+  "t1": "ambient, downtempo, dark soundscape mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000021": {
+  "t1": "ambient, downtempo, meditative dream mood, 163 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000022": {
+  "t1": "ambient, downtempo, meditative dream mood, 163 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000023": {
+  "t1": "ambient, downtempo, meditative melodic mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000024": {
+  "t1": "ambient, downtempo, meditative melodic mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000025": {
+  "t1": "ambient, downtempo, melodic retro mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000026": {
+  "t1": "ambient, downtempo, melodic retro mood, 162 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000027": {
+  "t1": "goa trance, downtempo, melodic space mood, 100 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000028": {
+  "t1": "goa trance, downtempo, melodic space mood, 100 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000029": {
+  "t1": "psy-trance, goa trance, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000030": {
+  "t1": "psy-trance, goa trance, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000031": {
+  "t1": "psy-trance, techno, space energetic mood, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000032": {
+  "t1": "psy-trance, techno, space energetic mood, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000033": {
+  "t1": "ambient, experimental, cinematic dark mood, 117 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000034": {
+  "t1": "ambient, experimental, cinematic dark mood, 117 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000035": {
+  "t1": "techno, bleep, melodic energetic mood, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000036": {
+  "t1": "techno, bleep, melodic energetic mood, 124 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000037": {
+  "t1": "downtempo, ambient, meditative dream mood, 94 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000038": {
+  "t1": "downtempo, ambient, meditative dream mood, 94 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000039": {
+  "t1": "experimental, ambient, dark cinematic mood, 136 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000040": {
+  "t1": "experimental, ambient, dark cinematic mood, 136 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000041": {
+  "t1": "downtempo, ambient, meditative cinematic mood, 164 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000042": {
+  "t1": "downtempo, ambient, meditative cinematic mood, 164 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000043": {
+  "t1": "downtempo, ambient, meditative cinematic mood, 164 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000044": {
+  "t1": "ambient, experimental, dark soundscape mood, 100 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000045": {
+  "t1": "ambient, experimental, dark soundscape mood, 100 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000046": {
+  "t1": "new beat, ebm, dark cinematic mood, 118 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000047": {
+  "t1": "new beat, ebm, dark cinematic mood, 118 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000048": {
+  "t1": "techno, ambient, space melodic mood, 136 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000049": {
+  "t1": "techno, ambient, space melodic mood, 136 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000050": {
+  "t1": "ambient, berlin-school, space dream mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000051": {
+  "t1": "ambient, berlin-school, space dream mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000052": {
+  "t1": "ambient, downtempo, meditative dream mood, 172 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000053": {
+  "t1": "ambient, downtempo, meditative dream mood, 172 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000054": {
+  "t1": "deep house, downtempo, 117 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000055": {
+  "t1": "deep house, downtempo, 117 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000056": {
+  "t1": "goa trance, psy-trance, melodic mood, 145 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000057": {
+  "t1": "goa trance, psy-trance, melodic mood, 145 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000058": {
+  "t1": "downtempo, trip hop, cinematic mood, 105 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000059": {
+  "t1": "downtempo, trip hop, cinematic mood, 105 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000060": {
+  "t1": "house, deep house, 110 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000061": {
+  "t1": "house, deep house, 110 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000062": {
+  "t1": "techno, deep techno, energetic retro mood, 131 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000063": {
+  "t1": "techno, deep techno, energetic retro mood, 131 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000064": {
+  "t1": "ambient, techno, space dream mood, 125 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000065": {
+  "t1": "ambient, techno, space dream mood, 125 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000066": {
+  "t1": "downtempo, ambient, cinematic mood, 123 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000067": {
+  "t1": "downtempo, ambient, cinematic mood, 123 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000068": {
+  "t1": "downtempo, ambient, 94 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000069": {
+  "t1": "downtempo, ambient, 94 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000070": {
+  "t1": "progressive trance, psy-trance, energetic retro mood, 134 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000071": {
+  "t1": "progressive trance, psy-trance, energetic retro mood, 134 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000072": {
+  "t1": "techno, progressive trance, energetic retro mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000073": {
+  "t1": "techno, progressive trance, energetic retro mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000074": {
+  "t1": "progressive trance, progressive house, energetic retro mood, 134 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000075": {
+  "t1": "progressive trance, progressive house, energetic retro mood, 134 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000076": {
+  "t1": "goa trance, psy-trance, melodic energetic mood, 142 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000077": {
+  "t1": "goa trance, psy-trance, melodic energetic mood, 142 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000078": {
+  "t1": "goa trance, psy-trance, melodic mood, 146 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000079": {
+  "t1": "goa trance, psy-trance, melodic mood, 146 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000080": {
+  "t1": "techno, electro, energetic retro mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000081": {
+  "t1": "techno, electro, energetic retro mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000082": {
+  "t1": "progressive breaks, breaks, space energetic mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000083": {
+  "t1": "progressive breaks, breaks, space energetic mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000084": {
+  "t1": "downtempo, chillwave, 110 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000085": {
+  "t1": "downtempo, chillwave, 110 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000086": {
+  "t1": "downtempo, deep house, 104 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000087": {
+  "t1": "downtempo, deep house, 104 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000088": {
+  "t1": "chillwave, downtempo, 120 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000089": {
+  "t1": "chillwave, downtempo, 120 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000090": {
+  "t1": "techno, ambient, space dream mood, 139 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000091": {
+  "t1": "techno, ambient, space dream mood, 139 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000092": {
+  "t1": "techno, idm, space dark mood, 142 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000093": {
+  "t1": "techno, idm, space dark mood, 142 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000094": {
+  "t1": "techno, breakcore, space energetic mood, 115 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000095": {
+  "t1": "techno, breakcore, space energetic mood, 115 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000096": {
+  "t1": "downtempo, ambient, 110 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000097": {
+  "t1": "downtempo, ambient, 110 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000098": {
+  "t1": "electro, techno, energetic retro mood, 129 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000099": {
+  "t1": "electro, techno, energetic retro mood, 129 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000100": {
+  "t1": "ambient, space meditative mood, 107 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000101": {
+  "t1": "ambient, space meditative mood, 107 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000102": {
+  "t1": "ambient, downtempo, meditative soundscape mood, 79 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000103": {
+  "t1": "ambient, downtempo, meditative soundscape mood, 79 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000104": {
+  "t1": "ambient, experimental, meditative soundscape mood, 120 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000105": {
+  "t1": "ambient, experimental, meditative soundscape mood, 120 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000106": {
+  "t1": "ambient, experimental, meditative soundscape mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000107": {
+  "t1": "ambient, experimental, meditative soundscape mood, 130 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000108": {
+  "t1": "ambient, downtempo, meditative mood, 96 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000109": {
+  "t1": "ambient, downtempo, meditative mood, 96 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000110": {
+  "t1": "ambient, downtempo, meditative dream mood, 99 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000111": {
+  "t1": "ambient, downtempo, meditative dream mood, 99 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000112": {
+  "t1": "ambient, experimental, meditative soundscape mood, 108 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000113": {
+  "t1": "ambient, experimental, meditative soundscape mood, 108 bpm",
+  "t2": null,
+  "t3": null
+ },
+ "000114": {
+  "t1": "ambient, experimental, meditative soundscape mood, 108 bpm",
+  "t2": null,
+  "t3": null
+ }
+}

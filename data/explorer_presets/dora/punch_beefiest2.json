@@ -1,0 +1,12 @@
+{
+ "schema": 1,
+ "kind": "dora",
+ "name": "punch_beefiest2",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "ckpt-dd": null,
+  "ckpt-path": "",
+  "ctl-dora-dd": "/run/media/kim/9a410a1d-a4a8-4faf-8298-bcaa2576ea9d/lumi_runs/runs/subloss_tgate_modes/subloss_v3sel_k5_s2/epoch=19-step=27000.ckpt",
+  "ctl-dora-strength": 0.45
+ }
+}

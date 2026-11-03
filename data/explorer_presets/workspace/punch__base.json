@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "kind": "workspace",
+ "name": "punch__base",
+ "saved": "2026-10-14 21:41:21",
+ "data": {
+  "refs": {
+   "prompt": "punch__base",
+   "sampler": "punch__base",
+   "dora": "punch__base"
+  }
+ }
+}

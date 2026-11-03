@@ -1,0 +1,293 @@
+# requirements.distributable.txt
+#
+# Portable reference for this ROCm 7.2 / RDNA4 environment.
+# This is NOT a drop-in replacement for requirements.txt — it documents
+# how to reconstruct the environment on a fresh AMD GPU system.
+#
+# Hardware target: AMD RDNA4 (gfx1201, e.g. RX 9070 XT), ROCm 7.2
+#
+# "# untested" = widened from the exact pin used in this environment;
+#   may work fine but has not been verified at this version boundary.
+#
+# ===========================================================================
+# STEP 1 — PyTorch ROCm stack
+# ===========================================================================
+# The torch/torchaudio/torchvision/triton builds below are ROCm 7.2 nightlies.
+# Download from AMD's nightly index or build from source:
+#   https://download.pytorch.org/whl/nightly/rocm7.2
+#   https://repo.radeon.com/rocm/manylinux/rocm-rel-7.2/
+#
+# Versions tested here:
+#   torch==2.9.1+rocm7.2.0
+#   torchaudio==2.9.0+rocm7.2.0
+#   torchvision==0.24.0+rocm7.2.0
+#   triton==3.5.1+rocm7.2.0
+#
+# Install via (adjust index URL when stable ROCm 7.2 wheels are published):
+#   pip install torch torchaudio torchvision triton \
+#       --extra-index-url https://download.pytorch.org/whl/nightly/rocm7.2
+
+# ===========================================================================
+# STEP 2 — ROCm SDK (architecture-specific)
+# ===========================================================================
+# gfx120X = RDNA4 (RX 9070 XT). Change to match your GPU:
+#   gfx110X = RDNA3 (RX 7xxx), gfx90a = MI250, etc.
+#   See: https://rocm.docs.amd.com/en/latest/reference/gpu-arch-specs.html
+rocm==7.11.0a20260107
+rocm-sdk-core==7.11.0a20260107
+rocm-sdk-libraries-gfx120X-all==7.11.0a20260107  # RDNA4 only — change suffix for other GPUs
+
+# ===========================================================================
+# STEP 3 — TensorFlow ROCm (from AMD's manylinux repo)
+# ===========================================================================
+tensorflow_rocm @ https://repo.radeon.com/rocm/manylinux/rocm-rel-7.2/tensorflow_rocm-2.20.0.dev0%2Bselfbuilt-cp312-cp312-manylinux_2_28_x86_64.whl
+
+# ===========================================================================
+# STEP 4 — ONNX Runtime MIGraphX (AMD GPU backend for ONNX)
+# ===========================================================================
+# Download the .whl from: https://github.com/ROCm/onnxruntime/releases
+onnxruntime-migraphx==1.23.2
+
+# ===========================================================================
+# STEP 5 — Essentia (pre-built wheels, not on PyPI)
+# ===========================================================================
+# Download from: https://essentia.upf.edu/python-documentation.html
+essentia==2.1b6.dev1389
+essentia-tensorflow==2.1b6.dev1389
+
+# ===========================================================================
+# STEP 6 — Flash Attention (AMD Triton-based, must match torch version)
+# ===========================================================================
+# Build from source for ROCm: https://github.com/ROCm/flash-attention
+flash_attn==2.8.3
+
+# ===========================================================================
+# STEP 7 — Git-sourced packages (no stable PyPI releases)
+# ===========================================================================
+
+# ADTOF drum transcription — no PyPI package
+-e git+https://github.com/xavriley/ADTOF-pytorch.git@85c192e78f716ea0b111cc8a5ee4a8f6a3a4f8a9#egg=adtof_pytorch
+
+# Facebook Audiobox Aesthetics — no PyPI package
+audiobox_aesthetics @ git+https://github.com/facebookresearch/audiobox-aesthetics.git@2618e9d451b456e9328b39495b5e6234678aa550
+
+# BS-RoFormer vocal/music separator — no PyPI package
+-e git+https://github.com/lucidrains/BS-RoFormer@1ccb8a8b07735bc45161a880419d0b92110eeb63#egg=BS_RoFormer
+
+# llama-cpp-python — fork with AMD ROCm fixes not yet in mainline
+llama_cpp_python @ git+https://github.com/abetlen/llama-cpp-python.git@c37132bac860fcc333255c36313f89c4f49d4c8d
+
+# madmom — no maintained PyPI release
+madmom @ git+https://github.com/CPJKU/madmom@27f032e8947204902c675e5e341a3faf5dc86dae
+
+# tapcorrect — no PyPI package
+tapcorrect @ git+https://github.com/MZehren/tapcorrect@4f2d21e73fb0137119a4136513c42936b322fc0b#subdirectory=python
+
+# timbral_models (AudioCommons) — no PyPI package
+-e git+https://github.com/AudioCommons/timbral_models.git@6a97eec621891a8e875a8968b0ae3fa0e58e2a5c#egg=timbral_models
+
+# transformers — forked for Qwen2.5-Omni RoPE fix; swap for mainline when merged upstream
+transformers @ git+https://github.com/lashahub/transformers@4c48132d27fb82d3a60d83f0c8a4385fd1293ccf
+
+# ===========================================================================
+# STEP 8 — ONNX
+# ===========================================================================
+# onnx-weekly==1.21.0.dev20260112 was used for MIGraphX op-set compatibility.
+# Stable onnx>=1.18.0 likely works but is untested at this boundary.
+onnx>=1.18.0  # untested; fall back to onnx-weekly if MIGraphX reports unsupported ops
+
+# ===========================================================================
+# Packages with known version constraints
+# ===========================================================================
+
+# numba+llvmlite must match each other exactly
+numba==0.63.1
+llvmlite==0.46.0
+
+# numpy: numba 0.63.x requires <2.4; tested at 1.26.4
+numpy>=1.24,<2.4
+
+# omegaconf 2.3.x requires antlr4-python3-runtime exactly 4.9.x
+omegaconf==2.3.0
+antlr4-python3-runtime==4.9.3
+
+# gast: TF AST transformer, version-sensitive — keep exact
+gast==0.7.0
+
+# protobuf: TF and ONNX both depend on this; major version breaks APIs
+protobuf>=4.0,<6
+
+# accelerate: keep tight — must stay compatible with the transformers fork above
+accelerate==1.12.0
+
+# autoawq: quantization APIs change between minor versions
+autoawq==0.2.9
+
+# bitsandbytes: ROCm support varies by version
+bitsandbytes>=0.47  # untested; 0.49.1 was used
+
+# keras: must be compatible with tensorflow_rocm version above
+keras>=3.10  # untested; 3.13.0 was used
+
+# demucs: model format and API change between versions
+demucs==4.0.1
+
+# crepe: ML model weights are version-tied
+crepe==0.0.16
+
+# bungee-python: small package, API may not be stable across versions
+bungee-python==0.2.1
+
+# ===========================================================================
+# Stable utility packages (broadened from exact pins; all untested at boundaries)
+# ===========================================================================
+
+absl-py>=2.0  # untested
+aiohappyeyeballs>=2.0  # untested
+aiohttp>=3.9  # untested
+aiosignal>=1.3  # untested
+anyio>=4.0  # untested
+astunparse>=1.6.3  # untested
+attrs>=24.0  # untested
+audio-separator>=0.40  # untested
+audioread>=3.0  # untested
+av>=14.0  # untested
+beartype>=0.18  # untested
+beautifulsoup4>=4.12  # untested
+certifi>=2024.0  # untested
+cffi>=1.17  # untested
+charset-normalizer>=3.3  # untested
+click>=8.0  # untested
+cloudpickle>=3.0  # untested
+coloredlogs>=15.0  # untested
+contourpy>=1.2  # untested
+cycler>=0.12  # untested
+Cython>=3.0  # untested
+datasets>=3.0  # untested
+decorator>=5.1  # untested
+decord>=0.6  # untested
+diffq>=0.2  # untested
+dill>=0.3.8  # untested
+diskcache>=5.6  # untested
+dora_search>=0.1.12  # untested
+EasyProcess>=1.1  # untested
+einops>=0.7  # untested
+entrypoint2>=1.1  # untested
+ffmpeg-python>=0.2.0  # untested
+filelock>=3.18  # untested
+flatbuffers>=25.0  # untested
+fonttools>=4.50  # untested
+frozenlist>=1.4  # untested
+fsspec>=2025.1  # untested
+future>=1.0  # untested
+google-pasta>=0.2  # untested
+grpcio>=1.60  # untested
+h11>=0.14  # untested
+h5py>=3.10  # untested
+hf-xet>=1.0  # untested
+hmmlearn>=0.3  # untested
+httpcore>=1.0  # untested
+httpx>=0.27  # untested
+huggingface_hub>=1.2  # untested
+humanfriendly>=10.0  # untested
+hyper-connections>=0.4  # untested
+idna>=3.7  # untested
+ImageIO>=2.35  # untested
+importlib_resources>=6.4  # untested
+jellyfish>=1.1  # untested
+Jinja2>=3.1  # untested
+joblib>=1.4  # untested
+julius>=0.2.7  # untested
+kiwisolver>=1.4  # untested
+lameenc>=1.7  # untested
+lazy_loader>=0.4  # untested
+libclang>=18.0  # untested
+librosa>=0.10  # untested; DSP output can shift between minor versions
+Markdown>=3.7  # untested
+markdown-it-py>=3.0  # untested
+MarkupSafe>=2.1  # untested
+matplotlib>=3.8  # untested
+mdurl>=0.1  # untested
+mido>=1.3  # untested
+mir_eval>=0.8  # untested
+ml_collections>=0.1.1  # untested
+ml_dtypes>=0.4  # untested
+mpmath>=1.3  # untested
+msgpack>=1.0  # untested
+multidict>=6.0  # untested
+multiprocess>=0.70  # untested
+musicbrainzngs>=0.7  # untested
+mutagen>=1.47  # untested
+namex>=0.0.8  # untested
+networkx>=3.3  # untested
+ninja>=1.11  # untested
+omegaconf==2.3.0  # see constraint note above
+onnx2torch-py313>=1.5  # untested
+openunmix>=1.3  # untested
+opt_einsum>=3.3  # untested
+optree>=0.13  # untested
+packaging>=24.0  # untested
+pandas>=2.1  # untested
+pedalboard>=0.9  # untested
+pyacoustid>=1.2  # untested
+pillow>=10.0  # untested
+pipdeptree>=2.20  # untested
+platformdirs>=4.0  # untested
+pooch>=1.8  # untested
+PoPE-pytorch>=0.0.15  # untested
+pretty_midi>=0.2.10  # untested
+propcache>=0.3  # untested
+psutil>=6.0  # untested
+pyarrow>=15.0  # untested
+pybind11>=2.13  # untested
+pycparser>=2.22  # untested
+pydub>=0.25  # untested
+Pygments>=2.18  # untested
+pyloudnorm>=0.1  # untested
+pyparsing>=3.1  # untested
+pyrubberband>=0.3  # untested
+python-dateutil>=2.9  # untested
+python-dotenv>=1.0  # untested
+pytz>=2024.1  # untested
+pyunpack>=0.3  # untested
+PyYAML>=6.0  # untested
+qwen-omni-utils>=0.0.8  # untested
+redis>=7.0  # untested
+regex>=2024.0  # untested
+requests>=2.31  # untested
+resampy>=0.4  # untested
+retrying>=1.3  # untested
+rich>=13.0  # untested
+rotary-embedding-torch>=0.6  # untested
+safetensors>=0.4  # untested
+samplerate>=0.1  # untested
+scikit-learn>=1.5  # untested
+scipy>=1.13  # untested
+setuptools>=75.0  # untested
+shellingham>=1.5  # untested
+six>=1.16  # untested
+soundfile>=0.12  # untested
+soupsieve>=2.5  # untested
+soxr>=0.3  # untested
+spotipy>=2.24  # untested
+submitit>=1.5  # untested
+sympy>=1.13  # untested
+tensorboard>=2.18  # untested
+tensorboard-data-server>=0.7  # untested
+termcolor>=2.0  # untested
+tidalapi>=0.8.10  # untested
+threadpoolctl>=3.5  # untested
+tokenizers>=0.21  # untested; keep close to transformers version
+torch-einops-utils>=0.0.20  # untested
+tqdm>=4.66  # untested
+treetable>=0.2  # untested
+typer-slim>=0.12  # untested
+typing_extensions>=4.12  # untested
+tzdata>=2025.1  # untested
+urllib3>=2.2  # untested
+Werkzeug>=3.0  # untested
+wheel>=0.43  # untested
+wrapt>=1.17  # untested
+xxhash>=3.4  # untested
+yarl>=1.9  # untested
+zstandard>=0.22  # untested
