@@ -118,14 +118,12 @@ def main():
         import os
         from classification.music_flamingo_transformers import MusicFlamingoTransformers
 
-        # Set memory optimization
-        os.environ['PYTORCH_ALLOC_CONF'] = 'expandable_segments:True'
+        # no expandable_segments: expandable_segments silently corrupts outputs on our ROCm (SAO MASTER 5; THE-FINN 2026-11-19)
 
         # Load model
         logger.info("Loading Music Flamingo model...")
         logger.info("✓ Flash Attention 2 enabled")
         logger.info("✓ Memory clearing enabled")
-        logger.info("✓ PYTORCH_ALLOC_CONF=expandable_segments:True")
         start = time.time()
         analyzer = MusicFlamingoTransformers(
             model_id="nvidia/music-flamingo-hf",
