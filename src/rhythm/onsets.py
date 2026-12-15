@@ -1,3 +1,4 @@
+# Last edited: WINTERMUTE 2026-12-15 -- single-folder mode writes that folder's .INFO, not its parent's
 """
 Onset Detection and Density Analysis for MIR Project
 
@@ -423,7 +424,7 @@ if __name__ == "__main__":
             )
 
             # Save to .INFO
-            info_path = get_info_path(path)
+            info_path = get_info_path(stems['full_mix'])
             safe_update(info_path, results)
 
             print(f"\nOnset Analysis Results:")
